@@ -1,9 +1,9 @@
 {
  "what": "Which crypto exchanges are paying customers out right now, read from the public ledgers",
- "read_at": "2026-12-30T17:05:22Z",
+ "read_at": "2026-12-30T18:05:35Z",
  "network_fee": {
   "network": "Ethereum",
-  "gwei_now": 0.309,
+  "gwei_now": 0.318,
   "gwei_usual": 0.093,
   "far_higher_than_usual": false,
   "note": "When this fee jumps, some exchanges stop paying on Ethereum until it has come down, and then the reason is probably the network."
@@ -149,6 +149,7 @@
    "coin": "FIL",
    "suspended_at": [
     "LBank",
+    "Bitvavo",
     "Toobit"
    ],
    "of_exchanges_that_trade_it": 18
@@ -187,7 +188,81 @@
     "Bitvavo",
     "OKX"
    ],
-   "of_exchanges_that_trade_it": 17
+   "of_exchanges_that_trade_it": 17,
+   "what_happened": "TAO belongs to the network Bittensor. After an attacker had moved about 230,000 TAO out of some of its largest accounts, the network stopped at 2026-12-30T06:22:48Z, and from then on nobody could send TAO on it. By 2026-12-30T17:39:00Z, it was running again. Each exchange decides for itself when it opens the coin again.",
+   "source": "https://cryptonews.com/news/bittensor-tao-exploit-chain-halt-risc-zero/",
+   "by_exchange": [
+    {
+     "exchange": "Gate",
+     "suspended_since": "2026-12-30T05:51:02Z",
+     "open_again_since": null
+    },
+    {
+     "exchange": "Bitrue",
+     "suspended_since": "2026-12-30T06:11:30Z",
+     "open_again_since": null
+    },
+    {
+     "exchange": "Bithumb",
+     "suspended_since": "2026-12-30T06:11:32Z",
+     "open_again_since": null
+    },
+    {
+     "exchange": "Bitvavo",
+     "suspended_since": "2026-12-30T06:11:47Z",
+     "open_again_since": null
+    },
+    {
+     "exchange": "OKX",
+     "suspended_since": "2026-12-30T06:20:59Z",
+     "open_again_since": null
+    },
+    {
+     "exchange": "Bitget",
+     "suspended_since": "2026-12-30T06:21:08Z",
+     "open_again_since": null
+    },
+    {
+     "exchange": "XT.com",
+     "suspended_since": "2026-12-30T06:21:24Z",
+     "open_again_since": null
+    },
+    {
+     "exchange": "LBank",
+     "suspended_since": "2026-12-30T06:31:27Z",
+     "open_again_since": null
+    },
+    {
+     "exchange": "KuCoin",
+     "suspended_since": "2026-12-30T06:51:05Z",
+     "open_again_since": null
+    },
+    {
+     "exchange": "MAX",
+     "suspended_since": "2026-12-30T07:41:43Z",
+     "open_again_since": null
+    },
+    {
+     "exchange": "HTX",
+     "suspended_since": "2026-12-30T07:51:10Z",
+     "open_again_since": null
+    },
+    {
+     "exchange": "Poloniex",
+     "suspended_since": "2026-12-30T08:01:20Z",
+     "open_again_since": null
+    },
+    {
+     "exchange": "WhiteBIT",
+     "suspended_since": "2026-12-30T09:41:21Z",
+     "open_again_since": null
+    },
+    {
+     "exchange": "Bitstamp",
+     "suspended_since": "2026-12-30T09:51:38Z",
+     "open_again_since": null
+    }
+   ]
   },
   {
    "coin": "HYPE",
@@ -235,12 +310,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Binance withdrawals suspended right now?",
-   "answer": "No. Binance is sending out USDT, USDC and SOL right now. The last withdrawal left 33 seconds ago on TRON. In the last hour we counted 29,163 withdrawals on 7 networks. Bitcoin withdrawals are going out as well, and the latest ones are in a block that came moments ago. Binance closes the accounts at its companies in France, Spain, Italy, Poland and Sweden on December 31, and customers in Italy and Spain were told that they could only withdraw until December 28.",
-   "last_withdrawal_at": "2026-12-30T17:06:27Z",
-   "seconds_since_last_withdrawal": 33,
-   "withdrawals_last_hour": 29214,
-   "usual_at_this_time_of_day": 28235,
-   "withdrawals_per_day_past_week": 499292,
+   "answer": "No. Binance is sending out USDT, USDC and SOL right now. The last withdrawal left 48 seconds ago on TRON. In the last hour we counted 26,781 withdrawals on 7 networks. Bitcoin withdrawals are going out as well, and the latest ones are in a block that came 7 minutes ago. Binance closes the accounts at its companies in France, Spain, Italy, Poland and Sweden on December 31, and customers in Italy and Spain were told that they could only withdraw until December 28.",
+   "last_withdrawal_at": "2026-12-30T18:06:12Z",
+   "seconds_since_last_withdrawal": 48,
+   "withdrawals_last_hour": 26851,
+   "usual_at_this_time_of_day": 25486,
+   "withdrawals_per_day_past_week": 501112,
    "longest_pause_past_week_seconds": 240,
    "counted_on": [
     "Arbitrum",
@@ -255,7 +330,7 @@
    "bitcoin": {
     "paying_out": true,
     "state": "paying",
-    "last_withdrawal_at": "2026-12-30T17:07:05Z"
+    "last_withdrawal_at": "2026-12-30T17:59:48Z"
    },
    "details": "https://loopholetape.com/withdrawals/binance.json"
   },
@@ -264,12 +339,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Kraken withdrawals suspended right now?",
-   "answer": "No. Kraken is sending out USDT, USDC and SOL right now. The last withdrawal left 81 seconds ago on Arbitrum. In the last hour we counted 1,781 withdrawals on 5 networks. Bitcoin withdrawals are going out as well, and the latest ones are in a block that came moments ago.",
-   "last_withdrawal_at": "2026-12-30T17:05:39Z",
-   "seconds_since_last_withdrawal": 81,
-   "withdrawals_last_hour": 1782,
-   "usual_at_this_time_of_day": 1583,
-   "withdrawals_per_day_past_week": 27998,
+   "answer": "No. Kraken is sending out USDT, USDC and SOL right now. The last withdrawal left 45 seconds ago on Arbitrum. In the last hour we counted 1,776 withdrawals on 5 networks. Bitcoin withdrawals are going out as well, and the latest ones are in a block that came 7 minutes ago.",
+   "last_withdrawal_at": "2026-12-30T18:06:15Z",
+   "seconds_since_last_withdrawal": 45,
+   "withdrawals_last_hour": 1776,
+   "usual_at_this_time_of_day": 1575,
+   "withdrawals_per_day_past_week": 28126,
    "longest_pause_past_week_seconds": 60,
    "counted_on": [
     "Arbitrum",
@@ -282,7 +357,7 @@
    "bitcoin": {
     "paying_out": true,
     "state": "paying",
-    "last_withdrawal_at": "2026-12-30T17:07:05Z"
+    "last_withdrawal_at": "2026-12-30T17:59:48Z"
    },
    "details": "https://loopholetape.com/withdrawals/kraken.json"
   },
@@ -291,12 +366,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Coinbase withdrawals suspended right now?",
-   "answer": "No. Coinbase is sending out USDT, USDC and SOL right now. The last withdrawal left 46 seconds ago on Base. In the last hour we counted 3,592 withdrawals on 5 networks. Bitcoin withdrawals are going out as well, and the latest ones are in a block that came moments ago.",
-   "last_withdrawal_at": "2026-12-30T17:06:14Z",
-   "seconds_since_last_withdrawal": 46,
-   "withdrawals_last_hour": 3589,
-   "usual_at_this_time_of_day": 3100,
-   "withdrawals_per_day_past_week": 60898,
+   "answer": "No. Coinbase is sending out USDT, USDC and SOL right now. The last withdrawal left 48 seconds ago on Arbitrum. In the last hour we counted 3,718 withdrawals on 5 networks. Bitcoin withdrawals are going out as well, and the latest ones are in a block that came 7 minutes ago.",
+   "last_withdrawal_at": "2026-12-30T18:06:12Z",
+   "seconds_since_last_withdrawal": 48,
+   "withdrawals_last_hour": 3726,
+   "usual_at_this_time_of_day": 3121,
+   "withdrawals_per_day_past_week": 61134,
    "longest_pause_past_week_seconds": 60,
    "counted_on": [
     "Arbitrum",
@@ -309,21 +384,21 @@
    "bitcoin": {
     "paying_out": true,
     "state": "paying",
-    "last_withdrawal_at": "2026-12-30T17:07:05Z"
+    "last_withdrawal_at": "2026-12-30T17:59:48Z"
    },
    "details": "https://loopholetape.com/withdrawals/coinbase.json"
   },
   {
    "exchange": "OKX",
    "paying_out": true,
-   "state": "paying",
+   "state": "part",
    "question": "Are OKX withdrawals suspended right now?",
-   "answer": "No, not in general, because OKX is sending out USDT, USDC and SOL right now. The last withdrawal left 33 seconds ago on TRON. In the last hour we counted 7,010 withdrawals on 7 networks. Its own system says, though, that TAO, EGLD, NEO and ZIL can't be withdrawn there at the moment. It says the same about USDT on Polygon. Bitcoin withdrawals are going out as well, and the latest ones are in a block that came moments ago.",
-   "last_withdrawal_at": "2026-12-30T17:06:27Z",
-   "seconds_since_last_withdrawal": 33,
-   "withdrawals_last_hour": 7030,
-   "usual_at_this_time_of_day": 6874,
-   "withdrawals_per_day_past_week": 136659,
+   "answer": "On TRON, they were, but withdrawals may be coming back. OKX's latest one there left 42 seconds ago. In the last 15 minutes we counted 83, where about 660 are usual at this time of day. On Ethereum, Solana, Polygon, Arbitrum, Base and BNB Chain, OKX is still paying. Bitcoin withdrawals are going out as well, and the latest ones are in a block that came 7 minutes ago.",
+   "last_withdrawal_at": "2026-12-30T18:06:18Z",
+   "seconds_since_last_withdrawal": 42,
+   "withdrawals_last_hour": 5417,
+   "usual_at_this_time_of_day": 6055,
+   "withdrawals_per_day_past_week": 136661,
    "longest_pause_past_week_seconds": 780,
    "counted_on": [
     "Arbitrum",
@@ -334,11 +409,14 @@
     "Solana",
     "TRON"
    ],
+   "not_on": [
+    "TRON"
+   ],
    "page": "https://loopholetape.com/withdrawals/okx",
    "bitcoin": {
     "paying_out": true,
     "state": "paying",
-    "last_withdrawal_at": "2026-12-30T17:07:05Z"
+    "last_withdrawal_at": "2026-12-30T17:59:48Z"
    },
    "details": "https://loopholetape.com/withdrawals/okx.json"
   },
@@ -347,12 +425,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Bybit withdrawals suspended right now?",
-   "answer": "No. Bybit is sending out USDT, USDC and SOL right now. The last withdrawal left 33 seconds ago on TRON. In the last hour we counted 6,884 withdrawals on 7 networks. Bitcoin withdrawals are going out as well, and the latest ones are in a block that came moments ago.",
-   "last_withdrawal_at": "2026-12-30T17:06:27Z",
-   "seconds_since_last_withdrawal": 33,
-   "withdrawals_last_hour": 6910,
-   "usual_at_this_time_of_day": 6526,
-   "withdrawals_per_day_past_week": 111407,
+   "answer": "No. Bybit is sending out USDT, USDC and SOL right now. The last withdrawal left 42 seconds ago on TRON. In the last hour we counted 6,735 withdrawals on 7 networks. Bitcoin withdrawals are going out as well, and the latest ones are in a block that came 7 minutes ago.",
+   "last_withdrawal_at": "2026-12-30T18:06:18Z",
+   "seconds_since_last_withdrawal": 42,
+   "withdrawals_last_hour": 6739,
+   "usual_at_this_time_of_day": 6254,
+   "withdrawals_per_day_past_week": 111960,
    "longest_pause_past_week_seconds": 60,
    "counted_on": [
     "Arbitrum",
@@ -367,7 +445,7 @@
    "bitcoin": {
     "paying_out": true,
     "state": "paying",
-    "last_withdrawal_at": "2026-12-30T17:07:05Z"
+    "last_withdrawal_at": "2026-12-30T17:59:48Z"
    },
    "details": "https://loopholetape.com/withdrawals/bybit.json"
   },
@@ -376,12 +454,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Crypto.com withdrawals suspended right now?",
-   "answer": "No. Crypto.com is sending out USDT, USDC and SOL right now. The last withdrawal left 2 minutes ago on Solana. In the last hour we counted 551 withdrawals on 4 networks. Bitcoin withdrawals are going out as well, and the latest ones are in a block that came moments ago. In Hong Kong, the last day for withdrawals from the Crypto.com app is December 31, 2026.",
-   "last_withdrawal_at": "2026-12-30T17:05:19Z",
-   "seconds_since_last_withdrawal": 101,
-   "withdrawals_last_hour": 551,
+   "answer": "No. Crypto.com is sending out USDT, USDC and SOL right now. The last withdrawal left 73 seconds ago on Solana. In the last hour we counted 565 withdrawals on 4 networks. Bitcoin withdrawals are going out as well, and the latest ones are in a block that came 7 minutes ago. In Hong Kong, the last day for withdrawals from the Crypto.com app is December 31, 2026.",
+   "last_withdrawal_at": "2026-12-30T18:05:47Z",
+   "seconds_since_last_withdrawal": 73,
+   "withdrawals_last_hour": 565,
    "usual_at_this_time_of_day": 498,
-   "withdrawals_per_day_past_week": 9632,
+   "withdrawals_per_day_past_week": 9684,
    "longest_pause_past_week_seconds": 180,
    "counted_on": [
     "Arbitrum",
@@ -395,7 +473,7 @@
    "bitcoin": {
     "paying_out": true,
     "state": "paying",
-    "last_withdrawal_at": "2026-12-30T17:07:05Z"
+    "last_withdrawal_at": "2026-12-30T17:59:48Z"
    },
    "details": "https://loopholetape.com/withdrawals/crypto-com.json"
   },
@@ -404,12 +482,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Bitget withdrawals suspended right now?",
-   "answer": "No, not in general, because Bitget is sending out USDT, USDC and SOL right now. The last withdrawal left 36 seconds ago on TRON. In the last hour we counted 1,606 withdrawals on 7 networks. Its own system says, though, that TAO can't be withdrawn there at the moment. Bitcoin withdrawals are going out as well, and the latest ones are in a block that came moments ago. Bitget no longer offers its service in the EU, and we don't know until when customers there can withdraw.",
-   "last_withdrawal_at": "2026-12-30T17:06:24Z",
-   "seconds_since_last_withdrawal": 36,
-   "withdrawals_last_hour": 1609,
-   "usual_at_this_time_of_day": 1310,
-   "withdrawals_per_day_past_week": 25059,
+   "answer": "No, not in general, because Bitget is sending out USDT, USDC and SOL right now. The last withdrawal left 48 seconds ago on TRON. In the last hour we counted 1,394 withdrawals on 6 networks. Its own system says, though, that TAO can't be withdrawn there at the moment. Bitcoin withdrawals are going out as well, and the latest ones are in a block that came 7 minutes ago. Bitget no longer offers its service in the EU, and we don't know until when customers there can withdraw.",
+   "last_withdrawal_at": "2026-12-30T18:06:12Z",
+   "seconds_since_last_withdrawal": 48,
+   "withdrawals_last_hour": 1403,
+   "usual_at_this_time_of_day": 1231,
+   "withdrawals_per_day_past_week": 25172,
    "longest_pause_past_week_seconds": 2100,
    "counted_on": [
     "Arbitrum",
@@ -424,7 +502,7 @@
    "bitcoin": {
     "paying_out": true,
     "state": "paying",
-    "last_withdrawal_at": "2026-12-30T17:07:05Z"
+    "last_withdrawal_at": "2026-12-30T17:59:48Z"
    },
    "details": "https://loopholetape.com/withdrawals/bitget.json"
   },
@@ -433,12 +511,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are KuCoin withdrawals suspended right now?",
-   "answer": "No, not in general, because KuCoin is sending out USDT, USDC and SOL right now. The last withdrawal left 33 seconds ago on TRON. In the last hour we counted 360 withdrawals on 7 networks. On Solana, though, KuCoin has sent out hardly any SOL since December 30, 13:26 UTC, although about 33 withdrawals of it an hour are usual there. USDT and USDC still go out on this network. KuCoin's own system says that withdrawals of SOL are open there, so it may be paying them from a wallet that we don't know yet. Its own system also says that TAO and ZIL can't be withdrawn there at the moment. The EU has banned business with KuCoin, and EU citizens have until January 7, 2027, to take their money out. KuCoin Australia has paused all withdrawals since December 22. Whoever has the coin Monero (XMR) at KuCoin can only withdraw it until December 31, 08:00 UTC.",
-   "last_withdrawal_at": "2026-12-30T17:06:27Z",
-   "seconds_since_last_withdrawal": 33,
-   "withdrawals_last_hour": 359,
-   "usual_at_this_time_of_day": 407,
-   "withdrawals_per_day_past_week": 7082,
+   "answer": "No, not in general, because KuCoin is sending out USDT, USDC and SOL right now. The last withdrawal left 63 seconds ago on BNB Chain. In the last hour we counted 369 withdrawals on 7 networks. On Solana, though, KuCoin has sent out hardly any SOL since December 30, 13:26 UTC, although about 32 withdrawals of it an hour are usual there. USDT and USDC still go out on this network. KuCoin's own system says that withdrawals of SOL are open there, so it may be paying them from a wallet that we don't know yet. Its own system also says that TAO and ZIL can't be withdrawn there at the moment. The EU has banned business with KuCoin, and EU citizens have until January 7, 2027, to take their money out. KuCoin Australia has paused all withdrawals since December 22. Whoever has the coin Monero (XMR) at KuCoin can only withdraw it until December 31, 08:00 UTC.",
+   "last_withdrawal_at": "2026-12-30T18:05:57Z",
+   "seconds_since_last_withdrawal": 63,
+   "withdrawals_last_hour": 368,
+   "usual_at_this_time_of_day": 390,
+   "withdrawals_per_day_past_week": 7105,
    "longest_pause_past_week_seconds": 180,
    "counted_on": [
     "Arbitrum",
@@ -454,7 +532,7 @@
      "coin": "SOL",
      "network": "Solana",
      "since": "2026-12-30T13:26:00Z",
-     "usual_withdrawals_per_hour": 33,
+     "usual_withdrawals_per_hour": 32,
      "its_own_system_says": "open"
     }
    ],
@@ -466,12 +544,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are MEXC withdrawals suspended right now?",
-   "answer": "No. MEXC is sending out USDT, USDC and SOL right now. The last withdrawal left 50 seconds ago on BNB Chain. In the last hour we counted 846 withdrawals on 7 networks. From January 9, 2027, banks and crypto companies in the United States are no longer allowed to accept money from MEXC. In France, MEXC is closing, and the last day for withdrawals there is March 4, 2027.",
-   "last_withdrawal_at": "2026-12-30T17:06:10Z",
-   "seconds_since_last_withdrawal": 50,
-   "withdrawals_last_hour": 844,
-   "usual_at_this_time_of_day": 789,
-   "withdrawals_per_day_past_week": 13660,
+   "answer": "No. MEXC is sending out USDT, USDC and SOL right now. The last withdrawal left 51 seconds ago on TRON. In the last hour we counted 870 withdrawals on 7 networks. From January 9, 2027, banks and crypto companies in the United States are no longer allowed to accept money from MEXC. In France, MEXC is closing, and the last day for withdrawals there is March 4, 2027.",
+   "last_withdrawal_at": "2026-12-30T18:06:09Z",
+   "seconds_since_last_withdrawal": 51,
+   "withdrawals_last_hour": 868,
+   "usual_at_this_time_of_day": 724,
+   "withdrawals_per_day_past_week": 13748,
    "longest_pause_past_week_seconds": 3060,
    "counted_on": [
     "Arbitrum",
@@ -490,12 +568,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are BingX withdrawals suspended right now?",
-   "answer": "No. BingX is sending out USDT and USDC right now. The last withdrawal left 39 seconds ago on BNB Chain. In the last hour we counted 1,409 withdrawals on 6 networks.",
-   "last_withdrawal_at": "2026-12-30T17:06:21Z",
-   "seconds_since_last_withdrawal": 39,
-   "withdrawals_last_hour": 1417,
-   "usual_at_this_time_of_day": 1273,
-   "withdrawals_per_day_past_week": 22691,
+   "answer": "No. BingX is sending out USDT and USDC right now. The last withdrawal left 48 seconds ago on TRON. In the last hour we counted 1,367 withdrawals on 6 networks.",
+   "last_withdrawal_at": "2026-12-30T18:06:12Z",
+   "seconds_since_last_withdrawal": 48,
+   "withdrawals_last_hour": 1374,
+   "usual_at_this_time_of_day": 1193,
+   "withdrawals_per_day_past_week": 22819,
    "longest_pause_past_week_seconds": 60,
    "counted_on": [
     "Arbitrum",
@@ -513,12 +591,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Gate withdrawals suspended right now?",
-   "answer": "No, not in general, because Gate is sending out USDT and USDC right now. The last withdrawal left 46 seconds ago on BNB Chain. In the last hour we counted 1,125 withdrawals on 6 networks. Its own system says, though, that TAO can't be withdrawn there at the moment. Bitcoin withdrawals are going out as well, and the latest ones are in a block that came 8 minutes ago.",
-   "last_withdrawal_at": "2026-12-30T17:06:14Z",
-   "seconds_since_last_withdrawal": 46,
-   "withdrawals_last_hour": 1126,
-   "usual_at_this_time_of_day": 973,
-   "withdrawals_per_day_past_week": 24197,
+   "answer": "No, not in general, because Gate is sending out USDT and USDC right now. The last withdrawal left 45 seconds ago on TRON. In the last hour we counted 1,074 withdrawals on 6 networks. Its own system says, though, that TAO can't be withdrawn there at the moment. Bitcoin withdrawals are going out as well, and the latest ones are in a block that came 7 minutes ago.",
+   "last_withdrawal_at": "2026-12-30T18:06:15Z",
+   "seconds_since_last_withdrawal": 45,
+   "withdrawals_last_hour": 1085,
+   "usual_at_this_time_of_day": 824,
+   "withdrawals_per_day_past_week": 24222,
    "longest_pause_past_week_seconds": 180,
    "counted_on": [
     "Arbitrum",
@@ -532,7 +610,7 @@
    "bitcoin": {
     "paying_out": true,
     "state": "paying",
-    "last_withdrawal_at": "2026-12-30T16:58:36Z"
+    "last_withdrawal_at": "2026-12-30T17:59:48Z"
    },
    "details": "https://loopholetape.com/withdrawals/gate.json"
   },
@@ -541,12 +619,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Revolut withdrawals suspended right now?",
-   "answer": "No. Revolut is sending out USDT and USDC right now. The last withdrawal left 85 seconds ago on Polygon. In the last hour we counted 233 withdrawals on 3 networks. Bitcoin withdrawals are going out as well, and the latest ones are in a block that came moments ago.",
-   "last_withdrawal_at": "2026-12-30T17:05:35Z",
-   "seconds_since_last_withdrawal": 85,
-   "withdrawals_last_hour": 233,
-   "usual_at_this_time_of_day": 174,
-   "withdrawals_per_day_past_week": 2902,
+   "answer": "No. Revolut is sending out USDT and USDC right now. The last withdrawal left 43 seconds ago on Arbitrum. In the last hour we counted 237 withdrawals on 3 networks. Bitcoin withdrawals are going out as well, and the latest ones are in a block that came 7 minutes ago.",
+   "last_withdrawal_at": "2026-12-30T18:06:17Z",
+   "seconds_since_last_withdrawal": 43,
+   "withdrawals_last_hour": 237,
+   "usual_at_this_time_of_day": 173,
+   "withdrawals_per_day_past_week": 2903,
    "longest_pause_past_week_seconds": 780,
    "counted_on": [
     "Arbitrum",
@@ -557,7 +635,7 @@
    "bitcoin": {
     "paying_out": true,
     "state": "paying",
-    "last_withdrawal_at": "2026-12-30T17:07:05Z"
+    "last_withdrawal_at": "2026-12-30T17:59:48Z"
    },
    "details": "https://loopholetape.com/withdrawals/revolut.json"
   },
@@ -566,12 +644,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Robinhood withdrawals suspended right now?",
-   "answer": "No. Robinhood is sending out USDC right now. The last withdrawal left 2 minutes ago on Polygon. In the last hour we counted 133 withdrawals on 4 networks.",
-   "last_withdrawal_at": "2026-12-30T17:05:20Z",
-   "seconds_since_last_withdrawal": 100,
-   "withdrawals_last_hour": 133,
-   "usual_at_this_time_of_day": 80,
-   "withdrawals_per_day_past_week": 1580,
+   "answer": "No. Robinhood is sending out USDC right now. The last withdrawal left 2 minutes ago on Ethereum. In the last hour we counted 133 withdrawals on 4 networks.",
+   "last_withdrawal_at": "2026-12-30T18:04:59Z",
+   "seconds_since_last_withdrawal": 121,
+   "withdrawals_last_hour": 134,
+   "usual_at_this_time_of_day": 86,
+   "withdrawals_per_day_past_week": 1586,
    "longest_pause_past_week_seconds": 780,
    "counted_on": [
     "Arbitrum",
@@ -587,12 +665,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Uphold withdrawals suspended right now?",
-   "answer": "No. Uphold is sending out USDT and USDC right now. The last withdrawal left 85 seconds ago on Ethereum. In the last hour we counted 30 withdrawals.",
-   "last_withdrawal_at": "2026-12-30T17:05:35Z",
-   "seconds_since_last_withdrawal": 85,
-   "withdrawals_last_hour": 30,
-   "usual_at_this_time_of_day": 26,
-   "withdrawals_per_day_past_week": 471,
+   "answer": "No. Uphold is sending out USDT and USDC right now. The last withdrawal left 6 minutes ago on Ethereum. In the last hour we counted 27 withdrawals.",
+   "last_withdrawal_at": "2026-12-30T18:00:35Z",
+   "seconds_since_last_withdrawal": 385,
+   "withdrawals_last_hour": 27,
+   "usual_at_this_time_of_day": 27,
+   "withdrawals_per_day_past_week": 470,
    "longest_pause_past_week_seconds": 2880,
    "counted_on": [
     "Ethereum"
@@ -605,12 +683,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Bitstamp withdrawals suspended right now?",
-   "answer": "No, not in general, because Bitstamp is sending out USDT, USDC and SOL right now. The last withdrawal left 2 minutes ago on Solana. In the last hour we counted 24 withdrawals on 3 networks. Its own system says, though, that TAO can't be withdrawn there at the moment.",
-   "last_withdrawal_at": "2026-12-30T17:05:18Z",
-   "seconds_since_last_withdrawal": 102,
-   "withdrawals_last_hour": 24,
-   "usual_at_this_time_of_day": 17,
-   "withdrawals_per_day_past_week": 295,
+   "answer": "No, not in general, because Bitstamp is sending out USDT, USDC and SOL right now. The last withdrawal left 4 minutes ago on Ethereum. In the last hour we counted 28 withdrawals on 3 networks. Its own system says, though, that TAO can't be withdrawn there at the moment.",
+   "last_withdrawal_at": "2026-12-30T18:02:35Z",
+   "seconds_since_last_withdrawal": 265,
+   "withdrawals_last_hour": 28,
+   "usual_at_this_time_of_day": 16,
+   "withdrawals_per_day_past_week": 298,
    "longest_pause_past_week_seconds": 8400,
    "counted_on": [
     "Arbitrum",
@@ -627,12 +705,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are HTX withdrawals suspended right now?",
-   "answer": "No, not in general, because HTX is sending out USDT, USDC and SOL right now. The last withdrawal left 36 seconds ago on TRON. In the last hour we counted 719 withdrawals on 5 networks. Its own system says, though, that HBAR, OP, KAS and 7 more well-known coins can't be withdrawn there at the moment. Bitcoin withdrawals are going out as well, and the latest ones are in a block that came 8 minutes ago. The EU has banned business with HTX, so people from the EU need a permit for a withdrawal.",
-   "last_withdrawal_at": "2026-12-30T17:06:24Z",
-   "seconds_since_last_withdrawal": 36,
-   "withdrawals_last_hour": 727,
-   "usual_at_this_time_of_day": 749,
-   "withdrawals_per_day_past_week": 13728,
+   "answer": "No, not in general, because HTX is sending out USDT, USDC and SOL right now. The last withdrawal left 45 seconds ago on TRON. In the last hour we counted 588 withdrawals on 5 networks. Its own system says, though, that HBAR, OP, KAS and 7 more well-known coins can't be withdrawn there at the moment. Bitcoin withdrawals are going out as well, and the latest ones are in a block that came 7 minutes ago. The EU has banned business with HTX, so people from the EU need a permit for a withdrawal.",
+   "last_withdrawal_at": "2026-12-30T18:06:15Z",
+   "seconds_since_last_withdrawal": 45,
+   "withdrawals_last_hour": 592,
+   "usual_at_this_time_of_day": 608,
+   "withdrawals_per_day_past_week": 13736,
    "longest_pause_past_week_seconds": 360,
    "counted_on": [
     "Arbitrum",
@@ -647,7 +725,7 @@
    "bitcoin": {
     "paying_out": true,
     "state": "paying",
-    "last_withdrawal_at": "2026-12-30T16:58:36Z"
+    "last_withdrawal_at": "2026-12-30T17:59:48Z"
    },
    "details": "https://loopholetape.com/withdrawals/htx.json"
   },
@@ -656,12 +734,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Bitunix withdrawals suspended right now?",
-   "answer": "No. Bitunix is sending out USDT, USDC and SOL right now. The last withdrawal left 59 seconds ago on BNB Chain. In the last hour we counted 183 withdrawals on 7 networks.",
-   "last_withdrawal_at": "2026-12-30T17:06:01Z",
-   "seconds_since_last_withdrawal": 59,
-   "withdrawals_last_hour": 181,
-   "usual_at_this_time_of_day": 181,
-   "withdrawals_per_day_past_week": 3113,
+   "answer": "No. Bitunix is sending out USDT, USDC and SOL right now. The last withdrawal left 63 seconds ago on BNB Chain. In the last hour we counted 191 withdrawals on 7 networks.",
+   "last_withdrawal_at": "2026-12-30T18:05:57Z",
+   "seconds_since_last_withdrawal": 63,
+   "withdrawals_last_hour": 191,
+   "usual_at_this_time_of_day": 177,
+   "withdrawals_per_day_past_week": 3131,
    "longest_pause_past_week_seconds": 300,
    "counted_on": [
     "Arbitrum",
@@ -680,11 +758,11 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Gemini withdrawals suspended right now?",
-   "answer": "No. Gemini is sending out USDT and USDC right now. The last withdrawal left 4 minutes ago on Ethereum. In the last hour we counted 21 withdrawals on 3 networks.",
-   "last_withdrawal_at": "2026-12-30T17:03:11Z",
-   "seconds_since_last_withdrawal": 229,
-   "withdrawals_last_hour": 21,
-   "usual_at_this_time_of_day": 8,
+   "answer": "No. Gemini is sending out USDT and USDC right now. The last withdrawal left 5 minutes ago on Ethereum. In the last hour we counted 13 withdrawals on 2 networks.",
+   "last_withdrawal_at": "2026-12-30T18:01:59Z",
+   "seconds_since_last_withdrawal": 301,
+   "withdrawals_last_hour": 13,
+   "usual_at_this_time_of_day": 10,
    "withdrawals_per_day_past_week": 131,
    "longest_pause_past_week_seconds": 8700,
    "counted_on": [
@@ -697,7 +775,7 @@
    "bitcoin": {
     "paying_out": null,
     "state": "rare",
-    "last_withdrawal_at": "2026-12-30T16:58:36Z"
+    "last_withdrawal_at": "2026-12-30T17:59:48Z"
    },
    "details": "https://loopholetape.com/withdrawals/gemini.json"
   },
@@ -706,12 +784,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Poloniex withdrawals suspended right now?",
-   "answer": "No, not in general, because Poloniex is sending out USDT, USDC and SOL right now. The last withdrawal left 51 seconds ago on TRON. In the last hour we counted 102 withdrawals on 4 networks. Its own system says, though, that SUI, NEAR, HBAR and 5 more well-known coins can't be withdrawn there at the moment.",
-   "last_withdrawal_at": "2026-12-30T17:06:09Z",
-   "seconds_since_last_withdrawal": 51,
-   "withdrawals_last_hour": 102,
-   "usual_at_this_time_of_day": 76,
-   "withdrawals_per_day_past_week": 1388,
+   "answer": "No, not in general, because Poloniex is sending out USDT, USDC and SOL right now. The last withdrawal left 69 seconds ago on TRON. In the last hour we counted 76 withdrawals on 4 networks. Its own system says, though, that SUI, NEAR, HBAR and 5 more well-known coins can't be withdrawn there at the moment.",
+   "last_withdrawal_at": "2026-12-30T18:05:51Z",
+   "seconds_since_last_withdrawal": 69,
+   "withdrawals_last_hour": 75,
+   "usual_at_this_time_of_day": 67,
+   "withdrawals_per_day_past_week": 1392,
    "longest_pause_past_week_seconds": 900,
    "counted_on": [
     "BNB Chain",
@@ -723,7 +801,7 @@
    "bitcoin": {
     "paying_out": null,
     "state": "rare",
-    "last_withdrawal_at": "2026-12-30T16:58:36Z"
+    "last_withdrawal_at": "2026-12-30T17:59:48Z"
    },
    "details": "https://loopholetape.com/withdrawals/poloniex.json"
   },
@@ -732,12 +810,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Upbit withdrawals suspended right now?",
-   "answer": "No. Upbit is sending out USDT and USDC right now. The last withdrawal left 75 seconds ago on TRON. In the last hour we counted 314 withdrawals on 2 networks. Upbit in South Korea pauses all withdrawals of coins on December 31 from 12:00 to about 22:00 UTC, for a planned audit.",
-   "last_withdrawal_at": "2026-12-30T17:05:45Z",
-   "seconds_since_last_withdrawal": 75,
-   "withdrawals_last_hour": 319,
-   "usual_at_this_time_of_day": 250,
-   "withdrawals_per_day_past_week": 7891,
+   "answer": "No. Upbit is sending out USDT and USDC right now. The last withdrawal left 72 seconds ago on TRON. In the last hour we counted 231 withdrawals on 2 networks. Upbit in South Korea pauses all withdrawals of coins on December 31 from 12:00 to about 22:00 UTC, for a planned audit.",
+   "last_withdrawal_at": "2026-12-30T18:05:48Z",
+   "seconds_since_last_withdrawal": 72,
+   "withdrawals_last_hour": 229,
+   "usual_at_this_time_of_day": 161,
+   "withdrawals_per_day_past_week": 7902,
    "longest_pause_past_week_seconds": 360,
    "counted_on": [
     "Ethereum",
@@ -751,12 +829,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Bithumb withdrawals suspended right now?",
-   "answer": "No, not in general, because Bithumb is sending out USDT and USDC right now. The last withdrawal left 39 seconds ago on TRON. In the last hour we counted 210 withdrawals on 2 networks. Its own system says, though, that TAO can't be withdrawn there at the moment. Bithumb pauses all withdrawals of coins on December 31 from 08:00 to about 18:00 UTC, for a planned audit.",
-   "last_withdrawal_at": "2026-12-30T17:06:21Z",
-   "seconds_since_last_withdrawal": 39,
-   "withdrawals_last_hour": 212,
-   "usual_at_this_time_of_day": 119,
-   "withdrawals_per_day_past_week": 3785,
+   "answer": "No, not in general, because Bithumb is sending out USDT and USDC right now. The last withdrawal left 2 minutes ago on TRON. In the last hour we counted 163 withdrawals on 2 networks. Its own system says, though, that TAO can't be withdrawn there at the moment. Bithumb pauses all withdrawals of coins on December 31 from 08:00 to about 18:00 UTC, for a planned audit.",
+   "last_withdrawal_at": "2026-12-30T18:04:39Z",
+   "seconds_since_last_withdrawal": 141,
+   "withdrawals_last_hour": 163,
+   "usual_at_this_time_of_day": 77,
+   "withdrawals_per_day_past_week": 3779,
    "longest_pause_past_week_seconds": 9240,
    "counted_on": [
     "Ethereum",
@@ -770,12 +848,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are LBank withdrawals suspended right now?",
-   "answer": "No, not in general, because LBank is sending out USDT and USDC right now. The last withdrawal left 48 seconds ago on BNB Chain. In the last hour we counted 268 withdrawals on 4 networks. Its own system says, though, that APT, ATOM, HBAR and 6 more well-known coins can't be withdrawn there at the moment.",
-   "last_withdrawal_at": "2026-12-30T17:06:12Z",
-   "seconds_since_last_withdrawal": 48,
-   "withdrawals_last_hour": 268,
-   "usual_at_this_time_of_day": 281,
-   "withdrawals_per_day_past_week": 5443,
+   "answer": "No, not in general, because LBank is sending out USDT and USDC right now. The last withdrawal left 50 seconds ago on BNB Chain. In the last hour we counted 250 withdrawals on 2 networks. Its own system says, though, that APT, ATOM, HBAR and 6 more well-known coins can't be withdrawn there at the moment.",
+   "last_withdrawal_at": "2026-12-30T18:06:10Z",
+   "seconds_since_last_withdrawal": 50,
+   "withdrawals_last_hour": 250,
+   "usual_at_this_time_of_day": 280,
+   "withdrawals_per_day_past_week": 5452,
    "longest_pause_past_week_seconds": 360,
    "counted_on": [
     "Arbitrum",
@@ -791,11 +869,11 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Bitvavo withdrawals suspended right now?",
-   "answer": "No, not in general, because Bitvavo is sending out USDC right now. The last withdrawal left 6 minutes ago on Ethereum. In the last hour we counted 23 withdrawals. Its own system says, though, that TAO, NEO and ZIL can't be withdrawn there at the moment. Bitcoin withdrawals are going out as well, and the latest ones are in a block that came moments ago.",
-   "last_withdrawal_at": "2026-12-30T17:00:35Z",
-   "seconds_since_last_withdrawal": 385,
-   "withdrawals_last_hour": 23,
-   "usual_at_this_time_of_day": 14,
+   "answer": "No, not in general, because Bitvavo is sending out USDC right now. The last withdrawal left 13 minutes ago on Ethereum. In the last hour we counted 14 withdrawals. Its own system says, though, that FIL, TAO, NEO and ZIL can't be withdrawn there at the moment. Bitcoin withdrawals are going out as well, and the latest ones are in a block that came 7 minutes ago.",
+   "last_withdrawal_at": "2026-12-30T17:54:23Z",
+   "seconds_since_last_withdrawal": 757,
+   "withdrawals_last_hour": 14,
+   "usual_at_this_time_of_day": 13,
    "withdrawals_per_day_past_week": 250,
    "longest_pause_past_week_seconds": 6960,
    "counted_on": [
@@ -805,7 +883,7 @@
    "bitcoin": {
     "paying_out": true,
     "state": "paying",
-    "last_withdrawal_at": "2026-12-30T17:07:05Z"
+    "last_withdrawal_at": "2026-12-30T17:59:48Z"
    },
    "details": "https://loopholetape.com/withdrawals/bitvavo.json"
   },
@@ -814,12 +892,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Bitfinex withdrawals suspended right now?",
-   "answer": "No, not in general, because Bitfinex is sending out USDT, USDC and SOL right now. The last withdrawal left 57 seconds ago on TRON. In the last hour we counted 45 withdrawals on 4 networks. Its own system says, though, that DOGE and ZEC can't be withdrawn there at the moment.",
-   "last_withdrawal_at": "2026-12-30T17:06:03Z",
-   "seconds_since_last_withdrawal": 57,
-   "withdrawals_last_hour": 44,
-   "usual_at_this_time_of_day": 16,
-   "withdrawals_per_day_past_week": 404,
+   "answer": "No, not in general, because Bitfinex is sending out USDT, USDC and SOL right now. The last withdrawal left 3 minutes ago on TRON. In the last hour we counted 28 withdrawals on 4 networks. Its own system says, though, that DOGE and ZEC can't be withdrawn there at the moment.",
+   "last_withdrawal_at": "2026-12-30T18:03:48Z",
+   "seconds_since_last_withdrawal": 192,
+   "withdrawals_last_hour": 29,
+   "usual_at_this_time_of_day": 14,
+   "withdrawals_per_day_past_week": 407,
    "longest_pause_past_week_seconds": 7140,
    "counted_on": [
     "Arbitrum",
@@ -832,7 +910,7 @@
    "bitcoin": {
     "paying_out": null,
     "state": "rare",
-    "last_withdrawal_at": "2026-12-30T16:58:36Z"
+    "last_withdrawal_at": "2026-12-30T17:59:48Z"
    },
    "details": "https://loopholetape.com/withdrawals/bitfinex.json"
   },
@@ -841,10 +919,10 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Phemex withdrawals suspended right now?",
-   "answer": "No. Phemex is sending out USDT and USDC right now. The last withdrawal left 8 minutes ago on TRON. In the last hour we counted 16 withdrawals on 5 networks.",
-   "last_withdrawal_at": "2026-12-30T16:59:04Z",
-   "seconds_since_last_withdrawal": 476,
-   "withdrawals_last_hour": 16,
+   "answer": "No. Phemex is sending out USDT and USDC right now. The last withdrawal left 7 minutes ago on Ethereum. In the last hour we counted 11 withdrawals on 3 networks.",
+   "last_withdrawal_at": "2026-12-30T17:59:59Z",
+   "seconds_since_last_withdrawal": 421,
+   "withdrawals_last_hour": 11,
    "usual_at_this_time_of_day": 11,
    "withdrawals_per_day_past_week": 202,
    "longest_pause_past_week_seconds": 3960,
@@ -860,7 +938,7 @@
    "bitcoin": {
     "paying_out": null,
     "state": "rare",
-    "last_withdrawal_at": "2026-12-30T16:58:36Z"
+    "last_withdrawal_at": "2026-12-30T17:59:48Z"
    },
    "details": "https://loopholetape.com/withdrawals/phemex.json"
   },
@@ -869,12 +947,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Bitpanda withdrawals suspended right now?",
-   "answer": "No. Bitpanda is sending out USDT and USDC right now. The last withdrawal left 3 minutes ago on BNB Chain. In the last hour we counted 30 withdrawals on 3 networks.",
-   "last_withdrawal_at": "2026-12-30T17:03:45Z",
-   "seconds_since_last_withdrawal": 195,
-   "withdrawals_last_hour": 30,
-   "usual_at_this_time_of_day": 26,
-   "withdrawals_per_day_past_week": 428,
+   "answer": "No. Bitpanda is sending out USDT and USDC right now. The last withdrawal left 79 seconds ago on BNB Chain. In the last hour we counted 33 withdrawals on 3 networks.",
+   "last_withdrawal_at": "2026-12-30T18:05:41Z",
+   "seconds_since_last_withdrawal": 79,
+   "withdrawals_last_hour": 32,
+   "usual_at_this_time_of_day": 25,
+   "withdrawals_per_day_past_week": 432,
    "longest_pause_past_week_seconds": 2760,
    "counted_on": [
     "Arbitrum",
@@ -890,12 +968,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are WhiteBIT withdrawals suspended right now?",
-   "answer": "No, not in general, because WhiteBIT is sending out USDT and USDC right now. The last withdrawal left 85 seconds ago on Ethereum. In the last hour we counted 99 withdrawals on 4 networks. Its own system says, though, that INJ, TAO and NEO can't be withdrawn there at the moment.",
-   "last_withdrawal_at": "2026-12-30T17:05:35Z",
-   "seconds_since_last_withdrawal": 85,
+   "answer": "No, not in general, because WhiteBIT is sending out USDT and USDC right now. The last withdrawal left 2 minutes ago on Ethereum. In the last hour we counted 98 withdrawals on 4 networks. Its own system says, though, that INJ, TAO and NEO can't be withdrawn there at the moment.",
+   "last_withdrawal_at": "2026-12-30T18:04:47Z",
+   "seconds_since_last_withdrawal": 133,
    "withdrawals_last_hour": 99,
-   "usual_at_this_time_of_day": 83,
-   "withdrawals_per_day_past_week": 1256,
+   "usual_at_this_time_of_day": 75,
+   "withdrawals_per_day_past_week": 1267,
    "longest_pause_past_week_seconds": 1980,
    "counted_on": [
     "Arbitrum",
@@ -916,12 +994,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are BloFin withdrawals suspended right now?",
-   "answer": "No. BloFin is sending out USDT, USDC and SOL right now. The last withdrawal left 39 seconds ago on TRON. In the last hour we counted 82 withdrawals on 7 networks.",
-   "last_withdrawal_at": "2026-12-30T17:06:21Z",
-   "seconds_since_last_withdrawal": 39,
-   "withdrawals_last_hour": 79,
-   "usual_at_this_time_of_day": 84,
-   "withdrawals_per_day_past_week": 1483,
+   "answer": "No. BloFin is sending out USDT, USDC and SOL right now. The last withdrawal left 57 seconds ago on BNB Chain. In the last hour we counted 100 withdrawals on 7 networks.",
+   "last_withdrawal_at": "2026-12-30T18:06:03Z",
+   "seconds_since_last_withdrawal": 57,
+   "withdrawals_last_hour": 106,
+   "usual_at_this_time_of_day": 80,
+   "withdrawals_per_day_past_week": 1496,
    "longest_pause_past_week_seconds": 600,
    "counted_on": [
     "Arbitrum",
@@ -936,7 +1014,7 @@
    "bitcoin": {
     "paying_out": null,
     "state": "rare",
-    "last_withdrawal_at": "2026-12-30T17:07:05Z"
+    "last_withdrawal_at": "2026-12-30T17:59:48Z"
    },
    "details": "https://loopholetape.com/withdrawals/blofin.json"
   },
@@ -945,12 +1023,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are WEEX withdrawals suspended right now?",
-   "answer": "No. WEEX is sending out USDT, USDC and SOL right now. The last withdrawal left 57 seconds ago on TRON. In the last hour we counted 231 withdrawals on 6 networks.",
-   "last_withdrawal_at": "2026-12-30T17:06:03Z",
-   "seconds_since_last_withdrawal": 57,
-   "withdrawals_last_hour": 228,
+   "answer": "No. WEEX is sending out USDT, USDC and SOL right now. The last withdrawal left 60 seconds ago on BNB Chain. In the last hour we counted 231 withdrawals on 7 networks.",
+   "last_withdrawal_at": "2026-12-30T18:06:00Z",
+   "seconds_since_last_withdrawal": 60,
+   "withdrawals_last_hour": 233,
    "usual_at_this_time_of_day": 191,
-   "withdrawals_per_day_past_week": 3920,
+   "withdrawals_per_day_past_week": 3939,
    "longest_pause_past_week_seconds": 360,
    "counted_on": [
     "Arbitrum",
@@ -965,7 +1043,7 @@
    "bitcoin": {
     "paying_out": null,
     "state": "rare",
-    "last_withdrawal_at": "2026-12-30T17:07:05Z"
+    "last_withdrawal_at": "2026-12-30T17:59:48Z"
    },
    "details": "https://loopholetape.com/withdrawals/weex.json"
   },
@@ -974,12 +1052,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are XT.com withdrawals suspended right now?",
-   "answer": "No, not in general, because XT.com is sending out USDT and USDC right now. The last withdrawal left 2 minutes ago on BNB Chain. In the last hour we counted 34 withdrawals on 4 networks. Its own system says, though, that HBAR, TAO, STX and ZIL can't be withdrawn there at the moment.",
-   "last_withdrawal_at": "2026-12-30T17:05:02Z",
-   "seconds_since_last_withdrawal": 118,
-   "withdrawals_last_hour": 36,
-   "usual_at_this_time_of_day": 26,
-   "withdrawals_per_day_past_week": 552,
+   "answer": "No, not in general, because XT.com is sending out USDT and USDC right now. The last withdrawal left 58 seconds ago on Polygon. In the last hour we counted 33 withdrawals on 4 networks. Its own system says, though, that HBAR, TAO, STX and ZIL can't be withdrawn there at the moment.",
+   "last_withdrawal_at": "2026-12-30T18:06:02Z",
+   "seconds_since_last_withdrawal": 58,
+   "withdrawals_last_hour": 34,
+   "usual_at_this_time_of_day": 22,
+   "withdrawals_per_day_past_week": 555,
    "longest_pause_past_week_seconds": 1680,
    "counted_on": [
     "Arbitrum",
@@ -997,12 +1075,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Bitso withdrawals suspended right now?",
-   "answer": "No. Bitso is sending out USDT and USDC right now. The last withdrawal left 73 seconds ago on Ethereum. In the last hour we counted 180 withdrawals on 5 networks.",
-   "last_withdrawal_at": "2026-12-30T17:05:47Z",
-   "seconds_since_last_withdrawal": 73,
-   "withdrawals_last_hour": 182,
-   "usual_at_this_time_of_day": 126,
-   "withdrawals_per_day_past_week": 1868,
+   "answer": "No. Bitso is sending out USDT and USDC right now. The last withdrawal left 66 seconds ago on TRON. In the last hour we counted 174 withdrawals on 5 networks.",
+   "last_withdrawal_at": "2026-12-30T18:05:54Z",
+   "seconds_since_last_withdrawal": 66,
+   "withdrawals_last_hour": 173,
+   "usual_at_this_time_of_day": 142,
+   "withdrawals_per_day_past_week": 1873,
    "longest_pause_past_week_seconds": 1380,
    "counted_on": [
     "Arbitrum",
@@ -1019,12 +1097,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Pionex withdrawals suspended right now?",
-   "answer": "No. Pionex is sending out USDT and USDC right now. The last withdrawal left 54 seconds ago on TRON. In the last hour we counted 85 withdrawals on 5 networks.",
-   "last_withdrawal_at": "2026-12-30T17:06:06Z",
-   "seconds_since_last_withdrawal": 54,
-   "withdrawals_last_hour": 84,
-   "usual_at_this_time_of_day": 64,
-   "withdrawals_per_day_past_week": 1227,
+   "answer": "No. Pionex is sending out USDT and USDC right now. The last withdrawal left 4 minutes ago on TRON. In the last hour we counted 70 withdrawals on 3 networks.",
+   "last_withdrawal_at": "2026-12-30T18:03:09Z",
+   "seconds_since_last_withdrawal": 231,
+   "withdrawals_last_hour": 71,
+   "usual_at_this_time_of_day": 61,
+   "withdrawals_per_day_past_week": 1235,
    "longest_pause_past_week_seconds": 840,
    "counted_on": [
     "Arbitrum",
@@ -1037,7 +1115,7 @@
    "bitcoin": {
     "paying_out": null,
     "state": "rare",
-    "last_withdrawal_at": "2026-12-30T16:58:36Z"
+    "last_withdrawal_at": "2026-12-30T17:20:47Z"
    },
    "details": "https://loopholetape.com/withdrawals/pionex.json"
   },
@@ -1055,12 +1133,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Indodax withdrawals suspended right now?",
-   "answer": "No. Indodax is sending out USDT, USDC and SOL right now. The last withdrawal left 47 seconds ago on BNB Chain. In the last hour we counted 112 withdrawals on 3 networks. On Solana, though, it has been silent for longer than usual.",
-   "last_withdrawal_at": "2026-12-30T17:06:13Z",
-   "seconds_since_last_withdrawal": 47,
-   "withdrawals_last_hour": 116,
-   "usual_at_this_time_of_day": 123,
-   "withdrawals_per_day_past_week": 3022,
+   "answer": "No. Indodax is sending out USDT, USDC and SOL right now. The last withdrawal left 3 minutes ago on TRON. In the last hour we counted 97 withdrawals on 3 networks. On Solana, though, it has been silent for longer than usual.",
+   "last_withdrawal_at": "2026-12-30T18:04:06Z",
+   "seconds_since_last_withdrawal": 174,
+   "withdrawals_last_hour": 98,
+   "usual_at_this_time_of_day": 107,
+   "withdrawals_per_day_past_week": 3016,
    "longest_pause_past_week_seconds": 720,
    "counted_on": [
     "Base",
@@ -1081,12 +1159,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are CoinSpot withdrawals suspended right now?",
-   "answer": "No. CoinSpot is sending out USDT and USDC right now. The last withdrawal left 2 minutes ago on Polygon. In the last hour we counted 58 withdrawals on 3 networks. Bitcoin withdrawals are going out as well, and the latest ones are in a block that came moments ago.",
-   "last_withdrawal_at": "2026-12-30T17:05:11Z",
-   "seconds_since_last_withdrawal": 109,
-   "withdrawals_last_hour": 58,
-   "usual_at_this_time_of_day": 58,
-   "withdrawals_per_day_past_week": 2050,
+   "answer": "No. CoinSpot is sending out USDT and USDC right now. The last withdrawal left 3 minutes ago on Ethereum. In the last hour we counted 53 withdrawals on 3 networks. Bitcoin withdrawals are going out as well, and the latest ones are in a block that came 7 minutes ago.",
+   "last_withdrawal_at": "2026-12-30T18:04:11Z",
+   "seconds_since_last_withdrawal": 169,
+   "withdrawals_last_hour": 54,
+   "usual_at_this_time_of_day": 45,
+   "withdrawals_per_day_past_week": 2041,
    "longest_pause_past_week_seconds": 600,
    "counted_on": [
     "Arbitrum",
@@ -1099,7 +1177,7 @@
    "bitcoin": {
     "paying_out": true,
     "state": "paying",
-    "last_withdrawal_at": "2026-12-30T17:07:05Z"
+    "last_withdrawal_at": "2026-12-30T17:59:48Z"
    },
    "details": "https://loopholetape.com/withdrawals/coinspot.json"
   },
@@ -1108,12 +1186,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Nexo withdrawals suspended right now?",
-   "answer": "No. Nexo is sending out USDT and USDC right now. The last withdrawal left 3 minutes ago on Ethereum. In the last hour we counted 28 withdrawals on 3 networks.",
-   "last_withdrawal_at": "2026-12-30T17:03:47Z",
-   "seconds_since_last_withdrawal": 193,
-   "withdrawals_last_hour": 28,
-   "usual_at_this_time_of_day": 29,
-   "withdrawals_per_day_past_week": 459,
+   "answer": "No. Nexo is sending out USDT and USDC right now. The last withdrawal left 4 minutes ago on Ethereum. In the last hour we counted 40 withdrawals on 4 networks.",
+   "last_withdrawal_at": "2026-12-30T18:03:11Z",
+   "seconds_since_last_withdrawal": 229,
+   "withdrawals_last_hour": 40,
+   "usual_at_this_time_of_day": 26,
+   "withdrawals_per_day_past_week": 464,
    "longest_pause_past_week_seconds": 3840,
    "counted_on": [
     "Arbitrum",
@@ -1130,11 +1208,11 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are CoinW withdrawals suspended right now?",
-   "answer": "No. CoinW is sending out USDT and USDC right now. The last withdrawal left 3 minutes ago on TRON. In the last hour we counted 39 withdrawals on 6 networks.",
-   "last_withdrawal_at": "2026-12-30T17:04:03Z",
-   "seconds_since_last_withdrawal": 177,
-   "withdrawals_last_hour": 39,
-   "usual_at_this_time_of_day": 42,
+   "answer": "No. CoinW is sending out USDT and USDC right now. The last withdrawal left 7 minutes ago on TRON. In the last hour we counted 31 withdrawals on 4 networks.",
+   "last_withdrawal_at": "2026-12-30T18:00:27Z",
+   "seconds_since_last_withdrawal": 393,
+   "withdrawals_last_hour": 31,
+   "usual_at_this_time_of_day": 36,
    "withdrawals_per_day_past_week": 940,
    "longest_pause_past_week_seconds": 1380,
    "counted_on": [
@@ -1149,7 +1227,7 @@
    "bitcoin": {
     "paying_out": null,
     "state": "rare",
-    "last_withdrawal_at": "2026-12-30T17:07:05Z"
+    "last_withdrawal_at": "2026-12-30T17:59:48Z"
    },
    "details": "https://loopholetape.com/withdrawals/coinw.json"
   },
@@ -1158,12 +1236,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Luno withdrawals suspended right now?",
-   "answer": "No. Luno is sending out USDT and USDC right now. The last withdrawal left 4 minutes ago on Ethereum. In the last hour we counted 8 withdrawals.",
-   "last_withdrawal_at": "2026-12-30T17:02:47Z",
-   "seconds_since_last_withdrawal": 253,
-   "withdrawals_last_hour": 8,
+   "answer": "No. Luno is sending out USDT and USDC right now. The last withdrawal left 4 minutes ago on Ethereum. In the last hour we counted 9 withdrawals.",
+   "last_withdrawal_at": "2026-12-30T18:02:35Z",
+   "seconds_since_last_withdrawal": 265,
+   "withdrawals_last_hour": 9,
    "usual_at_this_time_of_day": 9,
-   "withdrawals_per_day_past_week": 184,
+   "withdrawals_per_day_past_week": 183,
    "longest_pause_past_week_seconds": 11400,
    "counted_on": [
     "Ethereum"
@@ -1176,12 +1254,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Bitkub withdrawals suspended right now?",
-   "answer": "No. Bitkub is sending out USDT and USDC right now. The last withdrawal left 64 seconds ago on BNB Chain. In the last hour we counted 123 withdrawals on 5 networks.",
-   "last_withdrawal_at": "2026-12-30T17:05:56Z",
-   "seconds_since_last_withdrawal": 64,
-   "withdrawals_last_hour": 126,
-   "usual_at_this_time_of_day": 188,
-   "withdrawals_per_day_past_week": 4330,
+   "answer": "No. Bitkub is sending out USDT and USDC right now. The last withdrawal left 2 minutes ago on BNB Chain. In the last hour we counted 178 withdrawals on 5 networks.",
+   "last_withdrawal_at": "2026-12-30T18:05:10Z",
+   "seconds_since_last_withdrawal": 110,
+   "withdrawals_last_hour": 177,
+   "usual_at_this_time_of_day": 113,
+   "withdrawals_per_day_past_week": 4331,
    "longest_pause_past_week_seconds": 780,
    "counted_on": [
     "Arbitrum",
@@ -1199,12 +1277,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Paribu withdrawals suspended right now?",
-   "answer": "No. Paribu is sending out USDT and USDC right now. The last withdrawal left 13 minutes ago on Ethereum. In the last hour we counted 10 withdrawals on 3 networks.",
-   "last_withdrawal_at": "2026-12-30T16:54:11Z",
-   "seconds_since_last_withdrawal": 769,
-   "withdrawals_last_hour": 10,
+   "answer": "No. Paribu is sending out USDT and USDC right now. The last withdrawal left 63 seconds ago on TRON. In the last hour we counted 27 withdrawals on 3 networks.",
+   "last_withdrawal_at": "2026-12-30T18:05:57Z",
+   "seconds_since_last_withdrawal": 63,
+   "withdrawals_last_hour": 26,
    "usual_at_this_time_of_day": 16,
-   "withdrawals_per_day_past_week": 297,
+   "withdrawals_per_day_past_week": 300,
    "longest_pause_past_week_seconds": 6660,
    "counted_on": [
     "Arbitrum",
@@ -1220,11 +1298,11 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are HitBTC withdrawals suspended right now?",
-   "answer": "No, not in general, because HitBTC is sending out USDT and USDC right now. The last withdrawal left 11 minutes ago on Polygon. In the last hour we counted 31 withdrawals on 2 networks. Its own system says, though, that ETC can't be withdrawn there at the moment.",
-   "last_withdrawal_at": "2026-12-30T16:55:38Z",
-   "seconds_since_last_withdrawal": 682,
-   "withdrawals_last_hour": 31,
-   "usual_at_this_time_of_day": 22,
+   "answer": "No, not in general, because HitBTC is sending out USDT and USDC right now. The last withdrawal left 5 minutes ago on Polygon. In the last hour we counted 27 withdrawals on 2 networks. Its own system says, though, that ETC can't be withdrawn there at the moment.",
+   "last_withdrawal_at": "2026-12-30T18:02:23Z",
+   "seconds_since_last_withdrawal": 277,
+   "withdrawals_last_hour": 27,
+   "usual_at_this_time_of_day": 20,
    "withdrawals_per_day_past_week": 405,
    "longest_pause_past_week_seconds": 5160,
    "counted_on": [
@@ -1239,12 +1317,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are NonKYC withdrawals suspended right now?",
-   "answer": "No. NonKYC is sending out USDT, USDC and SOL right now. The last withdrawal left 40 seconds ago on BNB Chain. In the last hour we counted 25 withdrawals on 6 networks.",
-   "last_withdrawal_at": "2026-12-30T17:06:20Z",
-   "seconds_since_last_withdrawal": 40,
-   "withdrawals_last_hour": 25,
-   "usual_at_this_time_of_day": 17,
-   "withdrawals_per_day_past_week": 285,
+   "answer": "No. NonKYC is sending out USDT, USDC and SOL right now. The last withdrawal left 62 seconds ago on Polygon. In the last hour we counted 15 withdrawals on 6 networks.",
+   "last_withdrawal_at": "2026-12-30T18:05:58Z",
+   "seconds_since_last_withdrawal": 62,
+   "withdrawals_last_hour": 14,
+   "usual_at_this_time_of_day": 16,
+   "withdrawals_per_day_past_week": 286,
    "longest_pause_past_week_seconds": 2520,
    "counted_on": [
     "Arbitrum",
@@ -1268,12 +1346,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are BtcTurk withdrawals suspended right now?",
-   "answer": "No. BtcTurk is sending out USDT and USDC right now. The last withdrawal left 5 minutes ago on Ethereum. In the last hour we counted 21 withdrawals.",
-   "last_withdrawal_at": "2026-12-30T17:02:23Z",
-   "seconds_since_last_withdrawal": 277,
-   "withdrawals_last_hour": 21,
+   "answer": "No. BtcTurk is sending out USDT and USDC right now. The last withdrawal left 4 minutes ago on Ethereum. In the last hour we counted 20 withdrawals.",
+   "last_withdrawal_at": "2026-12-30T18:02:35Z",
+   "seconds_since_last_withdrawal": 265,
+   "withdrawals_last_hour": 20,
    "usual_at_this_time_of_day": 15,
-   "withdrawals_per_day_past_week": 224,
+   "withdrawals_per_day_past_week": 227,
    "longest_pause_past_week_seconds": 7500,
    "counted_on": [
     "Arbitrum",
@@ -1290,12 +1368,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Binance.US withdrawals suspended right now?",
-   "answer": "No. Binance.US is sending out USDT and USDC right now. The last withdrawal left 2 minutes ago on BNB Chain. In the last hour we counted 28 withdrawals on 2 networks.",
-   "last_withdrawal_at": "2026-12-30T17:05:10Z",
-   "seconds_since_last_withdrawal": 110,
-   "withdrawals_last_hour": 27,
-   "usual_at_this_time_of_day": 18,
-   "withdrawals_per_day_past_week": 355,
+   "answer": "No. Binance.US is sending out USDT and USDC right now. The last withdrawal left 3 minutes ago on BNB Chain. In the last hour we counted 22 withdrawals on 2 networks.",
+   "last_withdrawal_at": "2026-12-30T18:03:56Z",
+   "seconds_since_last_withdrawal": 184,
+   "withdrawals_last_hour": 23,
+   "usual_at_this_time_of_day": 24,
+   "withdrawals_per_day_past_week": 357,
    "longest_pause_past_week_seconds": 3420,
    "counted_on": [
     "BNB Chain",
@@ -1310,12 +1388,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are VALR withdrawals suspended right now?",
-   "answer": "No. VALR is sending out USDT and USDC right now. The last withdrawal left 3 minutes ago on Ethereum. In the last hour we counted 23 withdrawals on 2 networks.",
-   "last_withdrawal_at": "2026-12-30T17:04:11Z",
-   "seconds_since_last_withdrawal": 169,
-   "withdrawals_last_hour": 23,
+   "answer": "No. VALR is sending out USDT and USDC right now. The last withdrawal left 2 minutes ago on TRON. In the last hour we counted 36 withdrawals on 2 networks.",
+   "last_withdrawal_at": "2026-12-30T18:04:45Z",
+   "seconds_since_last_withdrawal": 135,
+   "withdrawals_last_hour": 36,
    "usual_at_this_time_of_day": 21,
-   "withdrawals_per_day_past_week": 453,
+   "withdrawals_per_day_past_week": 454,
    "longest_pause_past_week_seconds": 7680,
    "counted_on": [
     "Arbitrum",
@@ -1331,12 +1409,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Lemon withdrawals suspended right now?",
-   "answer": "No. Lemon is sending out USDT and USDC right now. The last withdrawal left 73 seconds ago on Ethereum. In the last hour we counted 196 withdrawals on 5 networks.",
-   "last_withdrawal_at": "2026-12-30T17:05:47Z",
-   "seconds_since_last_withdrawal": 73,
-   "withdrawals_last_hour": 193,
-   "usual_at_this_time_of_day": 174,
-   "withdrawals_per_day_past_week": 2648,
+   "answer": "No. Lemon is sending out USDT and USDC right now. The last withdrawal left 55 seconds ago on BNB Chain. In the last hour we counted 191 withdrawals on 4 networks.",
+   "last_withdrawal_at": "2026-12-30T18:06:05Z",
+   "seconds_since_last_withdrawal": 55,
+   "withdrawals_last_hour": 188,
+   "usual_at_this_time_of_day": 181,
+   "withdrawals_per_day_past_week": 2672,
    "longest_pause_past_week_seconds": 600,
    "counted_on": [
     "Arbitrum",
@@ -1354,12 +1432,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are MaiCoin withdrawals suspended right now?",
-   "answer": "No. MaiCoin is sending out USDT and USDC right now. The last withdrawal left 46 seconds ago on BNB Chain. In the last hour we counted 97 withdrawals on 4 networks.",
-   "last_withdrawal_at": "2026-12-30T17:06:14Z",
-   "seconds_since_last_withdrawal": 46,
-   "withdrawals_last_hour": 96,
-   "usual_at_this_time_of_day": 76,
-   "withdrawals_per_day_past_week": 1497,
+   "answer": "No. MaiCoin is sending out USDT and USDC right now. The last withdrawal left 77 seconds ago on BNB Chain. In the last hour we counted 69 withdrawals on 4 networks.",
+   "last_withdrawal_at": "2026-12-30T18:05:43Z",
+   "seconds_since_last_withdrawal": 77,
+   "withdrawals_last_hour": 69,
+   "usual_at_this_time_of_day": 51,
+   "withdrawals_per_day_past_week": 1499,
    "longest_pause_past_week_seconds": 2820,
    "counted_on": [
     "Arbitrum",
@@ -1375,12 +1453,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are MAX withdrawals suspended right now?",
-   "answer": "No, not in general, because MAX is sending out USDT and USDC right now. The last withdrawal left 3 minutes ago on Ethereum. In the last hour we counted 14 withdrawals on 3 networks. Its own system says, though, that TAO can't be withdrawn there at the moment.",
-   "last_withdrawal_at": "2026-12-30T17:04:11Z",
-   "seconds_since_last_withdrawal": 169,
-   "withdrawals_last_hour": 14,
-   "usual_at_this_time_of_day": 7,
-   "withdrawals_per_day_past_week": 197,
+   "answer": "No, not in general, because MAX is sending out USDT and USDC right now. The last withdrawal left 6 minutes ago on BNB Chain. In the last hour we counted 9 withdrawals on 2 networks. Its own system says, though, that TAO can't be withdrawn there at the moment.",
+   "last_withdrawal_at": "2026-12-30T18:00:58Z",
+   "seconds_since_last_withdrawal": 362,
+   "withdrawals_last_hour": 9,
+   "usual_at_this_time_of_day": 6,
+   "withdrawals_per_day_past_week": 198,
    "longest_pause_past_week_seconds": 5700,
    "counted_on": [
     "Arbitrum",
@@ -1396,12 +1474,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are BitoPro withdrawals suspended right now?",
-   "answer": "No. BitoPro is sending out USDT and USDC right now. The last withdrawal left 49 seconds ago on BNB Chain. In the last hour we counted 91 withdrawals on 2 networks.",
-   "last_withdrawal_at": "2026-12-30T17:06:11Z",
-   "seconds_since_last_withdrawal": 49,
-   "withdrawals_last_hour": 92,
-   "usual_at_this_time_of_day": 77,
-   "withdrawals_per_day_past_week": 1343,
+   "answer": "No. BitoPro is sending out USDT and USDC right now. The last withdrawal left 4 minutes ago on BNB Chain. In the last hour we counted 67 withdrawals on 2 networks.",
+   "last_withdrawal_at": "2026-12-30T18:02:50Z",
+   "seconds_since_last_withdrawal": 250,
+   "withdrawals_last_hour": 69,
+   "usual_at_this_time_of_day": 46,
+   "withdrawals_per_day_past_week": 1348,
    "longest_pause_past_week_seconds": 1920,
    "counted_on": [
     "BNB Chain",
@@ -1416,12 +1494,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Hotcoin withdrawals suspended right now?",
-   "answer": "No. Hotcoin is sending out USDT, USDC and SOL right now. The last withdrawal left 2 minutes ago on BNB Chain. In the last hour we counted 20 withdrawals on 3 networks.",
-   "last_withdrawal_at": "2026-12-30T17:05:16Z",
-   "seconds_since_last_withdrawal": 104,
-   "withdrawals_last_hour": 19,
-   "usual_at_this_time_of_day": 17,
-   "withdrawals_per_day_past_week": 760,
+   "answer": "No. Hotcoin is sending out USDT, USDC and SOL right now. The last withdrawal left 3 minutes ago on BNB Chain. In the last hour we counted 19 withdrawals on 3 networks.",
+   "last_withdrawal_at": "2026-12-30T18:04:16Z",
+   "seconds_since_last_withdrawal": 164,
+   "withdrawals_last_hour": 20,
+   "usual_at_this_time_of_day": 13,
+   "withdrawals_per_day_past_week": 757,
    "longest_pause_past_week_seconds": 3420,
    "counted_on": [
     "Arbitrum",
@@ -1441,7 +1519,7 @@
    "question": "Are Brasil Bitcoin withdrawals suspended right now?",
    "answer": "Probably yes. In the last hour we counted no withdrawals on 5 networks, where about 21 are usual at this time of day. The last one left 1 day ago on Ethereum. Either Brasil Bitcoin has paused withdrawals, or it pays from new wallets that we don't know yet.",
    "last_withdrawal_at": "2026-12-29T13:40:23Z",
-   "seconds_since_last_withdrawal": 98797,
+   "seconds_since_last_withdrawal": 102397,
    "withdrawals_last_hour": 0,
    "usual_at_this_time_of_day": 21,
    "withdrawals_per_day_past_week": 360,
@@ -1470,12 +1548,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Shakepay withdrawals suspended right now?",
-   "answer": "No. Shakepay is sending out USDC right now. The last withdrawal left 2 minutes ago on Ethereum. In the last hour we counted 32 withdrawals.",
-   "last_withdrawal_at": "2026-12-30T17:04:47Z",
-   "seconds_since_last_withdrawal": 133,
-   "withdrawals_last_hour": 32,
-   "usual_at_this_time_of_day": 29,
-   "withdrawals_per_day_past_week": 629,
+   "answer": "No. Shakepay is sending out USDC right now. The last withdrawal left 2 minutes ago on Ethereum. In the last hour we counted 36 withdrawals on 4 networks.",
+   "last_withdrawal_at": "2026-12-30T18:04:35Z",
+   "seconds_since_last_withdrawal": 145,
+   "withdrawals_last_hour": 36,
+   "usual_at_this_time_of_day": 37,
+   "withdrawals_per_day_past_week": 628,
    "longest_pause_past_week_seconds": 2040,
    "counted_on": [
     "Arbitrum",
@@ -1491,12 +1569,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Coinhako withdrawals suspended right now?",
-   "answer": "No. Coinhako is sending out USDT and USDC right now. The last withdrawal left 3 minutes ago on Ethereum. In the last hour we counted 4 withdrawals.",
-   "last_withdrawal_at": "2026-12-30T17:03:59Z",
-   "seconds_since_last_withdrawal": 181,
-   "withdrawals_last_hour": 4,
+   "answer": "It doesn't look like it. The last withdrawal we saw from Coinhako left 18 minutes ago, on Ethereum. Its longest pause in the past week was 5 hours and 43 minutes.",
+   "last_withdrawal_at": "2026-12-30T17:49:23Z",
+   "seconds_since_last_withdrawal": 1057,
+   "withdrawals_last_hour": 5,
    "usual_at_this_time_of_day": 2,
-   "withdrawals_per_day_past_week": 58,
+   "withdrawals_per_day_past_week": 59,
    "longest_pause_past_week_seconds": 20580,
    "counted_on": [
     "Ethereum"
@@ -1509,9 +1587,9 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are Coins.ph withdrawals suspended right now?",
-   "answer": "It doesn't look like it. The last withdrawal we saw from Coins.ph left 25 minutes ago, on BNB Chain. Its longest pause in the past week was 3 hours and 26 minutes. Since November 19, 2026, it only sends crypto to accounts at other regulated exchanges.",
-   "last_withdrawal_at": "2026-12-30T16:41:37Z",
-   "seconds_since_last_withdrawal": 1523,
+   "answer": "It doesn't look like it. The last withdrawal we saw from Coins.ph left 46 minutes ago, on BNB Chain. Its longest pause in the past week was 3 hours and 26 minutes. Since November 19, 2026, it only sends crypto to accounts at other regulated exchanges.",
+   "last_withdrawal_at": "2026-12-30T17:20:57Z",
+   "seconds_since_last_withdrawal": 2763,
    "withdrawals_last_hour": 3,
    "usual_at_this_time_of_day": 3,
    "withdrawals_per_day_past_week": 120,
@@ -1529,12 +1607,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are OSL withdrawals suspended right now?",
-   "answer": "No. OSL is sending out USDT, USDC and SOL right now. The last withdrawal left 10 minutes ago on BNB Chain. In the last hour we counted 4 withdrawals on 2 networks.",
-   "last_withdrawal_at": "2026-12-30T16:57:13Z",
-   "seconds_since_last_withdrawal": 587,
-   "withdrawals_last_hour": 4,
+   "answer": "No. OSL is sending out USDT, USDC and SOL right now. The last withdrawal left 5 minutes ago on TRON. In the last hour we counted 5 withdrawals on 3 networks.",
+   "last_withdrawal_at": "2026-12-30T18:02:12Z",
+   "seconds_since_last_withdrawal": 288,
+   "withdrawals_last_hour": 5,
    "usual_at_this_time_of_day": 4,
-   "withdrawals_per_day_past_week": 244,
+   "withdrawals_per_day_past_week": 243,
    "longest_pause_past_week_seconds": 8520,
    "counted_on": [
     "BNB Chain",
@@ -1556,12 +1634,12 @@
    "paying_out": true,
    "state": "paying",
    "question": "Are SwissBorg withdrawals suspended right now?",
-   "answer": "No. SwissBorg is sending out USDT, USDC and SOL right now. The last withdrawal left 4 minutes ago on Solana. In the last hour we counted 12 withdrawals on 2 networks.",
-   "last_withdrawal_at": "2026-12-30T17:03:06Z",
-   "seconds_since_last_withdrawal": 234,
-   "withdrawals_last_hour": 12,
-   "usual_at_this_time_of_day": 11,
-   "withdrawals_per_day_past_week": 180,
+   "answer": "No. SwissBorg is sending out USDT, USDC and SOL right now. The last withdrawal left 2 minutes ago on Solana. In the last hour we counted 19 withdrawals on 3 networks.",
+   "last_withdrawal_at": "2026-12-30T18:04:36Z",
+   "seconds_since_last_withdrawal": 144,
+   "withdrawals_last_hour": 19,
+   "usual_at_this_time_of_day": 10,
+   "withdrawals_per_day_past_week": 182,
    "longest_pause_past_week_seconds": 14340,
    "counted_on": [
     "Arbitrum",
@@ -1574,7 +1652,7 @@
    "bitcoin": {
     "paying_out": null,
     "state": "rare",
-    "last_withdrawal_at": "2026-12-30T16:58:36Z"
+    "last_withdrawal_at": "2026-12-30T17:59:48Z"
    },
    "details": "https://loopholetape.com/withdrawals/swissborg.json"
   },
