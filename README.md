@@ -1,6 +1,6 @@
 # Crypto withdrawal status: which exchanges are paying out right now, and which have stopped?
 
-**As of December 31, 2026, 22:06 UTC, 53 of the 54 exchanges in the first table are paying out at least one of these coins: USDT, USDC, SOL or Bitcoin. At [Coinhako](https://loopholetape.com/withdrawals/coinhako), no withdrawal has left in the last hour, which is normal for it.**
+**As of December 31, 2026, 23:06 UTC, 53 of the 54 exchanges in the first table are paying out at least one of these coins: USDT, USDC, SOL or Bitcoin. At [Coinhako](https://loopholetape.com/withdrawals/coinhako), no withdrawal has left in the last hour, which is normal for it.**
 
 As far as we know, customers of [Brasil Bitcoin](https://loopholetape.com/withdrawals/brasil-bitcoin), [WOO X Pro](https://loopholetape.com/withdrawals/woo-x), [CoinEx](https://loopholetape.com/withdrawals/coinex), [KuCoin Australia](https://loopholetape.com/withdrawals/kucoin), [Bamboo](https://loopholetape.com/withdrawals/bamboo), [BitMart](https://loopholetape.com/withdrawals/bitmart) and [AscendEX](https://loopholetape.com/withdrawals/ascendex) can’t withdraw normally right now, because these exchanges have shut down or suspended all withdrawals. [This table](#which-exchanges-have-shut-down-or-suspended-all-withdrawals) says what has happened there.
 
@@ -20,60 +20,60 @@ We only count USDT and USDC, two coins that are worth about one dollar each, SOL
 
 | Exchange | Is it paying out? | Withdrawals in the last hour, without Bitcoin | TRON | Ethereum | BNB Chain | Solana | Polygon | Arbitrum | Base | Bitcoin |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [Binance](https://loopholetape.com/withdrawals/binance) | Yes | 13,286 | 22:05 | 22:05 | 22:06 | 22:05 | 22:06 | 22:04 | 22:05 | 22:05 |
-| [Kraken](https://loopholetape.com/withdrawals/kraken) | Yes | 1,299 |  | 22:04 |  | 22:05 | 22:05 | 22:01 | 22:04 | 22:05 |
-| [Coinbase](https://loopholetape.com/withdrawals/coinbase) | Yes | 3,459 |  | 22:04 |  | 22:05 | 22:06 | 22:05 | 22:06 | 22:05 |
-| [OKX](https://loopholetape.com/withdrawals/okx) | Yes | 2,735 | 22:05 | 22:05 | 22:00 | 22:05 | 22:06 | 22:04 | 22:04 | 22:05 |
-| [Bybit](https://loopholetape.com/withdrawals/bybit) | Yes | 3,009 | 22:05 | 22:05 | 22:06 | 22:05 | 22:05 | 22:00 | 22:06 | 22:05 |
-| [Crypto.com](https://loopholetape.com/withdrawals/crypto-com) | Yes | 560 |  | 22:04 | Dec 28, 11:17 | 22:05 | 22:05 | 21:43 | 18:33 | 21:57 |
-| [Bitget](https://loopholetape.com/withdrawals/bitget) | Yes | 672 | 22:05 | 22:05 | 22:06 | 22:04 | 21:54 | 22:01 | 21:38 | 22:05 |
-| [KuCoin](https://loopholetape.com/withdrawals/kucoin) | Yes | 205 | 22:00 | 22:04 | 22:06 | 22:04 | 22:05 | 22:01 | 21:52 |  |
-| [MEXC](https://loopholetape.com/withdrawals/mexc) | Yes | 462 | 22:04 | 22:05 | 22:06 | 22:05 | 21:55 | 21:57 | 21:58 |  |
-| [BingX](https://loopholetape.com/withdrawals/bingx) | Yes | 433 | 22:05 | 22:02 | 22:05 |  | 22:01 | 22:01 | 22:05 |  |
-| [Gate](https://loopholetape.com/withdrawals/gate) | Yes | 527 | 22:05 | 22:05 | 22:05 |  | 22:04 | 22:03 | 22:05 | 21:57 |
-| [Revolut](https://loopholetape.com/withdrawals/revolut) | Yes | 111 |  | 22:05 |  |  | 22:03 | 21:58 |  | 22:05 |
-| [Robinhood](https://loopholetape.com/withdrawals/robinhood) | Yes | 90 |  | 22:04 |  |  | 22:04 | 22:04 | 21:54 |  |
-| [Uphold](https://loopholetape.com/withdrawals/uphold) | Yes | 39 |  | 22:04 |  |  |  |  |  |  |
-| [Bitstamp](https://loopholetape.com/withdrawals/bitstamp) | Yes | 8 | 19:39 | 21:53 |  | 22:03 | 21:18 | 17:45 |  |  |
-| [HTX](https://loopholetape.com/withdrawals/htx) | Yes | 192 | 22:05 | 22:04 | 19:47 | 21:34 | 16:21 | 21:16 | 12:54 | 22:05 |
-| [Bitunix](https://loopholetape.com/withdrawals/bitunix) | Yes | 101 | 22:04 | 22:01 | 22:03 | 22:04 | 22:01 | 21:44 | 21:38 |  |
-| [Gemini](https://loopholetape.com/withdrawals/gemini) | Yes | 3 |  | 21:49 |  |  | 19:52 | 18:54 | 19:58 | 21:57 |
-| [Poloniex](https://loopholetape.com/withdrawals/poloniex) | Yes | 24 | 21:59 | 22:02 | 22:04 | 20:53 |  |  |  | 22:05 |
-| [Upbit](https://loopholetape.com/withdrawals/upbit) | Yes | 238 | 22:04 | 21:41 |  |  |  |  |  |  |
-| [Bithumb](https://loopholetape.com/withdrawals/bithumb) | Yes | 171 | 22:05 | 21:44 |  |  |  |  |  |  |
-| [LBank](https://loopholetape.com/withdrawals/lbank) | Yes | 101 |  | 22:03 | 22:06 |  | 21:56 | 19:37 |  |  |
-| [Bitvavo](https://loopholetape.com/withdrawals/bitvavo) | Yes | 5 |  | 22:05 |  |  |  |  |  | 22:05 |
-| [Bitfinex](https://loopholetape.com/withdrawals/bitfinex) | Yes | 15 | 22:00 | 21:36 |  | 21:34 | 21:26 | 10:35 |  | 21:57 |
-| [Phemex](https://loopholetape.com/withdrawals/phemex) | Yes | 7 | 20:09 | 21:56 | 21:13 |  | 21:51 | 21:14 | 18:16 | 21:38 |
-| [Bitpanda](https://loopholetape.com/withdrawals/bitpanda) | Yes | 9 |  | 21:48 | 21:53 |  | 21:01 | Dec 27, 09:30 |  |  |
-| [WhiteBIT](https://loopholetape.com/withdrawals/whitebit) | Yes | 23 |  | 22:05 | 21:57 |  | 21:39 | 21:53 |  | 21:30 |
-| [BloFin](https://loopholetape.com/withdrawals/blofin) | Yes | 44 | 21:33 | 22:04 | 22:02 | 21:54 | 22:00 | 22:04 | 21:52 | 21:30 |
-| [WEEX](https://loopholetape.com/withdrawals/weex) | Yes | 75 | 22:04 | 21:58 | 22:06 | 21:57 | 21:20 | 21:44 | 19:32 | 21:30 |
-| [XT.com](https://loopholetape.com/withdrawals/xt) | Yes | 18 | 21:46 | 21:19 | 21:59 |  | 21:48 | 18:08 | 11:09 |  |
-| [Bitso](https://loopholetape.com/withdrawals/bitso) | Yes | 104 | 22:04 | 22:04 |  |  | 22:02 | 21:47 | 22:02 |  |
-| [Pionex](https://loopholetape.com/withdrawals/pionex) | Yes | 27 | 21:58 | 21:59 | 21:59 |  |  | 21:22 | 19:30 | 21:57 |
-| [Indodax](https://loopholetape.com/withdrawals/indodax) | Yes | 27 | 21:57 | 21:04 | 22:06 | Dec 30, 16:03 (silent) | 20:32 |  | 18:57 |  |
-| [CoinSpot](https://loopholetape.com/withdrawals/coinspot) | Yes | 51 |  | 22:05 | 22:03 |  | 21:48 | 05:57 | 20:46 | 22:05 |
-| [Nexo](https://loopholetape.com/withdrawals/nexo) | Yes | 9 |  | 22:01 | 13:41 |  | 21:58 | 03:38 | 16:24 |  |
-| [CoinW](https://loopholetape.com/withdrawals/coinw) | Yes | 19 | 22:04 | 21:10 | 22:02 |  | 22:01 | 21:25 | 10:54 | 21:30 |
-| [Luno](https://loopholetape.com/withdrawals/luno) | Yes | 7 |  | 22:01 |  |  |  |  |  |  |
-| [Bitkub](https://loopholetape.com/withdrawals/bitkub) | Yes | 35 | 21:46 | 21:36 | 22:02 |  | 21:47 | 19:53 | 17:19 |  |
-| [Paribu](https://loopholetape.com/withdrawals/paribu) | Yes | 19 | 21:52 | 21:26 | Dec 30, 09:45 |  |  | 21:48 |  |  |
-| [HitBTC](https://loopholetape.com/withdrawals/hitbtc) | Yes | 15 |  | 21:56 |  |  | 22:05 |  |  |  |
-| [NonKYC](https://loopholetape.com/withdrawals/nonkyc) | Yes | 8 | 20:36 | 21:17 | 21:58 | 21:21 | 22:00 | 14:56 | 18:14 | 16:38 |
-| [BtcTurk](https://loopholetape.com/withdrawals/btcturk) | Yes | 15 |  | 21:44 | 07:10 |  | Dec 29, 11:47 | Dec 29, 11:47 | Dec 29, 11:47 |  |
-| [Binance.US](https://loopholetape.com/withdrawals/binance-us) | Yes | 25 |  | 22:04 | 22:01 |  | 22:05 |  |  |  |
-| [VALR](https://loopholetape.com/withdrawals/valr) | Yes | 9 | 20:58 | 21:52 |  |  |  | 16:19 | 12:04 |  |
-| [Lemon](https://loopholetape.com/withdrawals/lemon) | Yes | 161 | 22:04 | 22:04 | 22:04 |  | 21:59 | 21:35 | 22:03 |  |
-| [MaiCoin](https://loopholetape.com/withdrawals/maicoin) | Yes | 18 |  | 21:53 | 22:06 |  | 21:47 | 19:45 |  |  |
-| [MAX](https://loopholetape.com/withdrawals/max) | Yes | 2 |  | 22:00 | 21:21 |  | 20:32 | 17:58 |  |  |
-| [BitoPro](https://loopholetape.com/withdrawals/bitopro) | Yes | 30 |  | 21:58 | 22:05 |  | 14:42 |  |  |  |
-| [Hotcoin](https://loopholetape.com/withdrawals/hotcoin) | Yes | 5 | 16:56 | 20:16 | 21:50 | 21:59 | 21:45 | 15:31 |  |  |
-| [Shakepay](https://loopholetape.com/withdrawals/shakepay) | Yes | 45 |  | 22:04 |  |  | 18:00 | 18:00 | 18:00 |  |
+| [Binance](https://loopholetape.com/withdrawals/binance) | Yes | 11,447 | 23:06 | 23:05 | 23:06 | 23:05 | 23:06 | 23:05 | 23:02 | 23:04 |
+| [Kraken](https://loopholetape.com/withdrawals/kraken) | Yes | 1,159 |  | 23:05 |  | 23:05 | 23:04 | 23:00 | 23:03 | 23:04 |
+| [Coinbase](https://loopholetape.com/withdrawals/coinbase) | Yes | 11,108 |  | 23:05 |  | 23:05 | 23:06 | 23:03 | 23:06 | 23:04 |
+| [OKX](https://loopholetape.com/withdrawals/okx) | Yes | 2,492 | 23:06 | 23:05 | 23:04 | 23:05 | 23:05 | 23:05 | 23:00 | 23:04 |
+| [Bybit](https://loopholetape.com/withdrawals/bybit) | Yes | 2,695 | 23:06 | 23:05 | 23:05 | 23:05 | 23:05 | 23:05 | 23:03 | 23:04 |
+| [Crypto.com](https://loopholetape.com/withdrawals/crypto-com) | Yes | 567 |  | 23:05 | Dec 28, 11:17 | 23:05 | 23:05 | 22:42 | 18:33 | 23:04 |
+| [Bitget](https://loopholetape.com/withdrawals/bitget) | Yes | 595 | 23:05 | 23:03 | 23:06 | 23:04 | 23:05 | 23:02 | 22:54 | 22:52 |
+| [KuCoin](https://loopholetape.com/withdrawals/kucoin) | Yes | 192 | 23:06 | 23:04 | 23:06 | 23:04 | 22:58 | 23:04 | 22:57 |  |
+| [MEXC](https://loopholetape.com/withdrawals/mexc) | Yes | 379 | 23:06 | 23:03 | 23:06 | 23:05 | 23:06 | 23:01 | 23:05 |  |
+| [BingX](https://loopholetape.com/withdrawals/bingx) | Yes | 338 | 23:06 | 23:04 | 23:05 |  | 22:50 | 23:05 | 22:50 |  |
+| [Gate](https://loopholetape.com/withdrawals/gate) | Yes | 456 | 23:05 | 23:03 | 23:05 |  | 23:06 | 22:50 | 23:06 | 22:43 |
+| [Revolut](https://loopholetape.com/withdrawals/revolut) | Yes | 105 |  | 23:02 |  |  | 23:03 | 22:53 |  | 23:04 |
+| [Robinhood](https://loopholetape.com/withdrawals/robinhood) | Yes | 91 |  | 23:04 |  |  | 23:00 | 23:03 | 23:03 |  |
+| [Uphold](https://loopholetape.com/withdrawals/uphold) | Yes | 27 |  | 23:05 |  |  |  |  |  |  |
+| [Bitstamp](https://loopholetape.com/withdrawals/bitstamp) | Yes | 8 | 19:39 | 22:38 |  | 23:01 | 21:18 | 17:45 |  |  |
+| [HTX](https://loopholetape.com/withdrawals/htx) | Yes | 168 | 23:06 | 23:05 | 19:47 | 21:34 | 16:21 | 21:16 | 12:54 | 23:04 |
+| [Bitunix](https://loopholetape.com/withdrawals/bitunix) | Yes | 91 | 23:01 | 23:03 | 23:05 | 22:55 | 23:02 | 22:51 | 22:46 |  |
+| [Gemini](https://loopholetape.com/withdrawals/gemini) | Yes | 5 |  | 23:05 |  |  | 19:52 | 18:54 | 19:58 | 21:57 |
+| [Poloniex](https://loopholetape.com/withdrawals/poloniex) | Yes | 17 | 23:06 | 22:58 | 23:06 | 23:04 |  |  |  | 22:51 |
+| [Upbit](https://loopholetape.com/withdrawals/upbit) | Yes | 336 | 23:05 | 23:01 |  |  |  |  |  |  |
+| [Bithumb](https://loopholetape.com/withdrawals/bithumb) | Yes | 177 | 23:06 | 23:04 |  |  |  |  |  |  |
+| [LBank](https://loopholetape.com/withdrawals/lbank) | Yes | 84 |  | 22:34 | 23:06 |  | 22:18 | 19:37 |  |  |
+| [Bitvavo](https://loopholetape.com/withdrawals/bitvavo) | Yes | 7 |  | 23:00 |  |  |  |  |  | 23:04 |
+| [Bitfinex](https://loopholetape.com/withdrawals/bitfinex) | Yes | 19 | 23:00 | 22:48 |  | 22:44 | 21:26 | 10:35 |  | 23:04 |
+| [Phemex](https://loopholetape.com/withdrawals/phemex) | Yes | 9 | 22:17 | 22:12 | 22:39 |  | 22:32 | 23:01 | 18:16 | 22:51 |
+| [Bitpanda](https://loopholetape.com/withdrawals/bitpanda) | Yes | 13 |  | 22:53 | 22:56 |  | 23:04 | Dec 27, 09:30 |  |  |
+| [WhiteBIT](https://loopholetape.com/withdrawals/whitebit) | Yes | 22 |  | 23:02 | 23:05 |  | 22:26 | 22:48 |  | 22:43 |
+| [BloFin](https://loopholetape.com/withdrawals/blofin) | Yes | 59 | 22:43 | 22:49 | 23:04 | 23:05 | 22:43 | 22:59 | 22:58 | 22:45 |
+| [WEEX](https://loopholetape.com/withdrawals/weex) | Yes | 73 | 23:01 | 23:03 | 23:05 | 22:45 | 22:43 | 22:48 | 19:32 | 23:04 |
+| [XT.com](https://loopholetape.com/withdrawals/xt) | Yes | 12 | 22:40 | 22:06 | 22:53 |  | 23:05 | 18:08 | 11:09 |  |
+| [Bitso](https://loopholetape.com/withdrawals/bitso) | Yes | 103 | 23:02 | 23:01 |  |  | 23:05 | 23:03 | 22:58 |  |
+| [Pionex](https://loopholetape.com/withdrawals/pionex) | Yes | 33 | 22:56 | 21:59 | 23:03 |  |  | 23:03 | 22:29 | 21:57 |
+| [Indodax](https://loopholetape.com/withdrawals/indodax) | Yes | 33 | 22:57 | 21:04 | 23:00 | Dec 30, 16:03 (silent) | 20:32 |  | 18:57 |  |
+| [CoinSpot](https://loopholetape.com/withdrawals/coinspot) | Yes | 94 |  | 23:04 | 23:03 |  | 22:51 | 05:57 | 20:46 | 23:04 |
+| [Nexo](https://loopholetape.com/withdrawals/nexo) | Yes | 14 |  | 22:55 | 22:29 |  | 23:05 | 03:38 | 16:24 |  |
+| [CoinW](https://loopholetape.com/withdrawals/coinw) | Yes | 17 | 22:52 | 21:10 | 23:05 |  | 22:01 | 22:11 | 10:54 | 21:30 |
+| [Luno](https://loopholetape.com/withdrawals/luno) | Yes | 5 |  | 23:02 |  |  |  |  |  |  |
+| [Bitkub](https://loopholetape.com/withdrawals/bitkub) | Yes | 22 | 22:44 | 22:54 | 23:03 |  | 23:05 | 19:53 | 17:19 |  |
+| [Paribu](https://loopholetape.com/withdrawals/paribu) | Yes | 10 | 23:04 | 22:56 | Dec 30, 09:45 |  |  | 21:48 |  |  |
+| [HitBTC](https://loopholetape.com/withdrawals/hitbtc) | Yes | 10 |  | 21:56 |  |  | 23:02 |  |  |  |
+| [NonKYC](https://loopholetape.com/withdrawals/nonkyc) | Yes | 7 | 20:36 | 21:17 | 22:52 | 22:53 | 22:00 | 14:56 | 18:14 | 22:43 |
+| [BtcTurk](https://loopholetape.com/withdrawals/btcturk) | Yes | 16 |  | 22:58 | 07:10 |  | Dec 29, 11:47 | Dec 29, 11:47 | Dec 29, 11:47 |  |
+| [Binance.US](https://loopholetape.com/withdrawals/binance-us) | Yes | 20 |  | 23:05 | 23:04 |  | 22:05 |  |  |  |
+| [VALR](https://loopholetape.com/withdrawals/valr) | Yes | 2 | 20:58 | 22:28 |  |  |  | 16:19 | 12:04 |  |
+| [Lemon](https://loopholetape.com/withdrawals/lemon) | Yes | 140 | 23:05 | 23:03 | 23:02 |  | 23:04 | 21:35 | 22:03 |  |
+| [MaiCoin](https://loopholetape.com/withdrawals/maicoin) | Yes | 20 |  | 23:02 | 23:03 |  | 23:04 | 19:45 |  |  |
+| [MAX](https://loopholetape.com/withdrawals/max) | Yes | 5 |  | 22:35 | 22:52 |  | 20:32 | 17:58 |  |  |
+| [BitoPro](https://loopholetape.com/withdrawals/bitopro) | Yes | 24 |  | 22:42 | 23:04 |  | 14:42 |  |  |  |
+| [Hotcoin](https://loopholetape.com/withdrawals/hotcoin) | Yes | 9 | 16:56 | 20:16 | 22:53 | 21:59 | 22:24 | 15:31 |  |  |
+| [Shakepay](https://loopholetape.com/withdrawals/shakepay) | Yes | 51 |  | 23:04 |  |  | 18:00 | 18:00 | 18:00 |  |
 | [Coinhako](https://loopholetape.com/withdrawals/coinhako) | Nothing in the last hour, which is normal for it | 0 |  | 18:20 |  |  |  |  |  |  |
-| [Coins.ph](https://loopholetape.com/withdrawals/coins-ph) | Yes | 1 |  | 21:15 | 18:20 |  |  | 17:14 |  |  |
-| [OSL](https://loopholetape.com/withdrawals/osl) | Yes | 3 | 17:45 | 21:20 | 21:11 | 21:58 | Dec 25, 11:52 |  |  | 20:43 |
-| [SwissBorg](https://loopholetape.com/withdrawals/swissborg) | Yes | 15 |  | 22:01 |  | 21:59 | 20:37 | 15:32 | 18:57 | 21:57 |
+| [Coins.ph](https://loopholetape.com/withdrawals/coins-ph) | Yes | 1 |  | 22:15 | 18:20 |  |  | 17:14 |  |  |
+| [OSL](https://loopholetape.com/withdrawals/osl) | Yes | 1 | 17:45 | 21:20 | 21:11 | 22:54 | Dec 25, 11:52 |  |  | 20:43 |
+| [SwissBorg](https://loopholetape.com/withdrawals/swissborg) | Yes | 6 |  | 22:07 |  | 22:55 | 20:37 | 15:32 | 18:57 | 23:04 |
 
 An empty field means that the exchange doesn’t pay there, or that we don’t know its wallet there yet.
 
@@ -98,7 +98,7 @@ According to their own lists, these exchanges have suspended withdrawals of the 
 
 | Exchange | Suspended coins |
 |---|---|
-| [HTX](https://loopholetape.com/withdrawals/htx) | HBAR, KAS, LDO, NEO, OP, PAXG, RENDER, TAO, XAUT, ZIL |
+| [HTX](https://loopholetape.com/withdrawals/htx) | HBAR, HYPE, KAS, LDO, NEO, OP, PAXG, RENDER, TAO, XAUT, ZIL |
 | [LBank](https://loopholetape.com/withdrawals/lbank) | APT, ATOM, ETC, FIL, HYPE, NEO, TAO, ZIL |
 | [Poloniex](https://loopholetape.com/withdrawals/poloniex) | A, HYPE, KAS, NEAR, STX, TAO |
 | [OKX](https://loopholetape.com/withdrawals/okx) | EGLD, NEO, TAO, ZIL |
