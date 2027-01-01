@@ -1,283 +1,283 @@
 read_at,exchange,network,state,last_withdrawal_at,withdrawals_last_hour,usual_at_this_time_of_day,page
-2027-01-01T05:06:08Z,Binance,BNB Chain,paying,2027-01-01T05:06:08Z,7160,9203,https://loopholetape.com/withdrawals/binance
-2027-01-01T05:06:30Z,Binance,TRON,paying,2027-01-01T05:06:30Z,2841,3584,https://loopholetape.com/withdrawals/binance
-2027-01-01T05:05:59Z,Binance,Ethereum,paying,2027-01-01T05:05:59Z,880,1029,https://loopholetape.com/withdrawals/binance
-2027-01-01T05:05:39Z,Binance,Solana,paying,2027-01-01T05:05:23Z,657,770,https://loopholetape.com/withdrawals/binance
-2027-01-01T05:05:39Z,Binance,Polygon,paying,2027-01-01T05:04:47Z,185,352,https://loopholetape.com/withdrawals/binance
-2027-01-01T05:06:00Z,Binance,Arbitrum,paying,2027-01-01T05:06:00Z,92,126,https://loopholetape.com/withdrawals/binance
-2027-01-01T05:05:44Z,Binance,Base,paying,2027-01-01T05:05:44Z,40,63,https://loopholetape.com/withdrawals/binance
-2027-01-01T05:05:39Z,Kraken,Solana,paying,2027-01-01T05:05:26Z,540,511,https://loopholetape.com/withdrawals/kraken
-2027-01-01T05:05:39Z,Kraken,Ethereum,paying,2027-01-01T05:05:35Z,171,198,https://loopholetape.com/withdrawals/kraken
-2027-01-01T05:05:39Z,Kraken,Polygon,paying,2027-01-01T05:03:41Z,18,19,https://loopholetape.com/withdrawals/kraken
-2027-01-01T05:05:39Z,Kraken,Base,paying,2027-01-01T04:58:58Z,16,15,https://loopholetape.com/withdrawals/kraken
-2027-01-01T05:05:39Z,Kraken,Arbitrum,paying,2027-01-01T05:02:28Z,8,12,https://loopholetape.com/withdrawals/kraken
-2027-01-01T05:06:25Z,Coinbase,Base,paying,2027-01-01T05:06:25Z,13526,705,https://loopholetape.com/withdrawals/coinbase
-2027-01-01T05:05:39Z,Coinbase,Ethereum,paying,2027-01-01T05:05:11Z,782,838,https://loopholetape.com/withdrawals/coinbase
-2027-01-01T05:05:39Z,Coinbase,Solana,paying,2027-01-01T05:05:39Z,747,683,https://loopholetape.com/withdrawals/coinbase
-2027-01-01T05:05:39Z,Coinbase,Polygon,paying,2027-01-01T05:05:20Z,192,241,https://loopholetape.com/withdrawals/coinbase
-2027-01-01T05:05:39Z,Coinbase,Arbitrum,paying,2027-01-01T05:04:28Z,17,41,https://loopholetape.com/withdrawals/coinbase
-2027-01-01T05:06:27Z,OKX,TRON,paying,2027-01-01T05:06:27Z,2360,2854,https://loopholetape.com/withdrawals/okx
-2027-01-01T05:05:39Z,OKX,Ethereum,paying,2027-01-01T05:05:35Z,917,1094,https://loopholetape.com/withdrawals/okx
-2027-01-01T05:05:39Z,OKX,Solana,paying,2027-01-01T05:05:38Z,359,388,https://loopholetape.com/withdrawals/okx
-2027-01-01T05:06:15Z,OKX,Polygon,paying,2027-01-01T05:06:15Z,241,323,https://loopholetape.com/withdrawals/okx
-2027-01-01T05:06:16Z,OKX,Arbitrum,paying,2027-01-01T05:06:16Z,141,204,https://loopholetape.com/withdrawals/okx
-2027-01-01T05:06:24Z,OKX,Base,paying,2027-01-01T05:06:24Z,40,30,https://loopholetape.com/withdrawals/okx
-2027-01-01T05:05:39Z,OKX,BNB Chain,paying,2027-01-01T04:58:11Z,7,5,https://loopholetape.com/withdrawals/okx
-2027-01-01T05:06:18Z,Bybit,TRON,paying,2027-01-01T05:06:18Z,496,772,https://loopholetape.com/withdrawals/bybit
-2027-01-01T05:06:15Z,Bybit,BNB Chain,paying,2027-01-01T05:06:15Z,550,764,https://loopholetape.com/withdrawals/bybit
-2027-01-01T05:05:39Z,Bybit,Solana,paying,2027-01-01T05:05:25Z,212,283,https://loopholetape.com/withdrawals/bybit
-2027-01-01T05:05:59Z,Bybit,Ethereum,paying,2027-01-01T05:05:59Z,113,129,https://loopholetape.com/withdrawals/bybit
-2027-01-01T05:06:17Z,Bybit,Polygon,paying,2027-01-01T05:06:17Z,109,136,https://loopholetape.com/withdrawals/bybit
-2027-01-01T05:06:14Z,Bybit,Arbitrum,paying,2027-01-01T05:06:14Z,26,58,https://loopholetape.com/withdrawals/bybit
-2027-01-01T05:05:39Z,Bybit,Base,paying,2027-01-01T05:05:16Z,16,11,https://loopholetape.com/withdrawals/bybit
-2027-01-01T05:05:39Z,Crypto.com,Solana,paying,2027-01-01T05:05:13Z,284,252,https://loopholetape.com/withdrawals/crypto-com
-2027-01-01T05:05:47Z,Crypto.com,Ethereum,paying,2027-01-01T05:05:47Z,54,43,https://loopholetape.com/withdrawals/crypto-com
-2027-01-01T05:05:39Z,Crypto.com,Polygon,paying,2027-01-01T05:05:18Z,19,17,https://loopholetape.com/withdrawals/crypto-com
-2027-01-01T05:05:39Z,Crypto.com,Arbitrum,idle,2027-01-01T04:06:24Z,1,3,https://loopholetape.com/withdrawals/crypto-com
-2027-01-01T05:05:39Z,Crypto.com,Base,rare,2026-12-31T18:33:37Z,0,0,https://loopholetape.com/withdrawals/crypto-com
-2027-01-01T05:05:39Z,Crypto.com,BNB Chain,rare,2026-12-28T11:17:53Z,0,0,https://loopholetape.com/withdrawals/crypto-com
-2027-01-01T05:06:03Z,Bitget,BNB Chain,paying,2027-01-01T05:06:03Z,401,494,https://loopholetape.com/withdrawals/bitget
-2027-01-01T05:06:27Z,Bitget,TRON,paying,2027-01-01T05:06:27Z,170,222,https://loopholetape.com/withdrawals/bitget
-2027-01-01T05:05:39Z,Bitget,Solana,paying,2027-01-01T05:04:30Z,51,67,https://loopholetape.com/withdrawals/bitget
-2027-01-01T05:05:39Z,Bitget,Ethereum,paying,2027-01-01T05:05:11Z,34,39,https://loopholetape.com/withdrawals/bitget
-2027-01-01T05:05:39Z,Bitget,Polygon,paying,2027-01-01T05:04:02Z,5,11,https://loopholetape.com/withdrawals/bitget
-2027-01-01T05:05:39Z,Bitget,Arbitrum,paying,2027-01-01T05:01:01Z,9,13,https://loopholetape.com/withdrawals/bitget
-2027-01-01T05:05:39Z,Bitget,Base,paying,2027-01-01T05:05:03Z,8,6,https://loopholetape.com/withdrawals/bitget
-2027-01-01T05:05:39Z,KuCoin,TRON,paying,2027-01-01T05:04:36Z,25,49,https://loopholetape.com/withdrawals/kucoin
-2027-01-01T05:06:18Z,KuCoin,BNB Chain,paying,2027-01-01T05:06:18Z,21,54,https://loopholetape.com/withdrawals/kucoin
-2027-01-01T05:05:39Z,KuCoin,Solana,paying,2027-01-01T05:02:47Z,17,25,https://loopholetape.com/withdrawals/kucoin
-2027-01-01T05:06:17Z,KuCoin,Polygon,paying,2027-01-01T05:06:17Z,3,9,https://loopholetape.com/withdrawals/kucoin
-2027-01-01T05:05:39Z,KuCoin,Ethereum,paying,2027-01-01T04:10:59Z,1,7,https://loopholetape.com/withdrawals/kucoin
-2027-01-01T05:05:39Z,KuCoin,Arbitrum,paying,2027-01-01T04:45:56Z,5,4,https://loopholetape.com/withdrawals/kucoin
-2027-01-01T05:05:39Z,KuCoin,Base,idle,2027-01-01T02:30:01Z,0,2,https://loopholetape.com/withdrawals/kucoin
-2027-01-01T05:06:03Z,MEXC,BNB Chain,paying,2027-01-01T05:06:03Z,134,173,https://loopholetape.com/withdrawals/mexc
-2027-01-01T05:06:06Z,MEXC,TRON,paying,2027-01-01T05:06:06Z,69,93,https://loopholetape.com/withdrawals/mexc
-2027-01-01T05:05:39Z,MEXC,Solana,paying,2027-01-01T05:04:02Z,61,60,https://loopholetape.com/withdrawals/mexc
-2027-01-01T05:05:39Z,MEXC,Ethereum,paying,2027-01-01T05:03:11Z,31,39,https://loopholetape.com/withdrawals/mexc
-2027-01-01T05:05:39Z,MEXC,Polygon,paying,2027-01-01T05:00:20Z,8,14,https://loopholetape.com/withdrawals/mexc
-2027-01-01T05:05:39Z,MEXC,Arbitrum,paying,2027-01-01T04:55:02Z,2,7,https://loopholetape.com/withdrawals/mexc
-2027-01-01T05:05:39Z,MEXC,Base,paying,2027-01-01T04:58:02Z,6,4,https://loopholetape.com/withdrawals/mexc
-2027-01-01T05:05:50Z,BingX,BNB Chain,paying,2027-01-01T05:05:50Z,251,389,https://loopholetape.com/withdrawals/bingx
-2027-01-01T05:06:15Z,BingX,TRON,paying,2027-01-01T05:06:15Z,108,149,https://loopholetape.com/withdrawals/bingx
-2027-01-01T05:05:59Z,BingX,Ethereum,paying,2027-01-01T05:05:59Z,17,27,https://loopholetape.com/withdrawals/bingx
-2027-01-01T05:05:39Z,BingX,Arbitrum,paying,2027-01-01T04:55:17Z,7,17,https://loopholetape.com/withdrawals/bingx
-2027-01-01T05:05:39Z,BingX,Polygon,paying,2027-01-01T05:00:23Z,5,12,https://loopholetape.com/withdrawals/bingx
-2027-01-01T05:05:39Z,BingX,Base,paying,2027-01-01T05:05:19Z,1,2,https://loopholetape.com/withdrawals/bingx
-2027-01-01T05:06:12Z,Gate,TRON,paying,2027-01-01T05:06:12Z,254,341,https://loopholetape.com/withdrawals/gate
-2027-01-01T05:06:11Z,Gate,BNB Chain,paying,2027-01-01T05:06:11Z,243,330,https://loopholetape.com/withdrawals/gate
-2027-01-01T05:06:11Z,Gate,Base,paying,2027-01-01T05:06:11Z,23,28,https://loopholetape.com/withdrawals/gate
-2027-01-01T05:05:39Z,Gate,Polygon,paying,2027-01-01T05:05:12Z,33,51,https://loopholetape.com/withdrawals/gate
-2027-01-01T05:05:39Z,Gate,Ethereum,paying,2027-01-01T05:02:47Z,30,45,https://loopholetape.com/withdrawals/gate
-2027-01-01T05:05:39Z,Gate,Arbitrum,paying,2027-01-01T05:05:10Z,32,41,https://loopholetape.com/withdrawals/gate
-2027-01-01T05:05:39Z,Revolut,Ethereum,paying,2027-01-01T05:02:11Z,38,27,https://loopholetape.com/withdrawals/revolut
-2027-01-01T05:05:39Z,Revolut,Polygon,paying,2027-01-01T04:51:48Z,4,6,https://loopholetape.com/withdrawals/revolut
-2027-01-01T05:05:39Z,Revolut,Arbitrum,paying,2027-01-01T04:58:40Z,3,2,https://loopholetape.com/withdrawals/revolut
-2027-01-01T05:05:39Z,Robinhood,Ethereum,paying,2027-01-01T05:05:11Z,37,35,https://loopholetape.com/withdrawals/robinhood
-2027-01-01T05:05:39Z,Robinhood,Base,paying,2027-01-01T05:00:51Z,13,15,https://loopholetape.com/withdrawals/robinhood
-2027-01-01T05:05:39Z,Robinhood,Polygon,paying,2027-01-01T05:04:45Z,10,10,https://loopholetape.com/withdrawals/robinhood
-2027-01-01T05:05:39Z,Robinhood,Arbitrum,paying,2027-01-01T05:02:20Z,6,5,https://loopholetape.com/withdrawals/robinhood
-2027-01-01T05:05:47Z,Uphold,Ethereum,paying,2027-01-01T05:05:47Z,27,18,https://loopholetape.com/withdrawals/uphold
-2027-01-01T05:05:39Z,Bitstamp,Solana,paying,2027-01-01T04:45:45Z,2,4,https://loopholetape.com/withdrawals/bitstamp
-2027-01-01T05:05:39Z,Bitstamp,Ethereum,paying,2027-01-01T04:31:23Z,3,1,https://loopholetape.com/withdrawals/bitstamp
-2027-01-01T05:05:39Z,Bitstamp,TRON,rare,2026-12-31T19:39:27Z,0,0,https://loopholetape.com/withdrawals/bitstamp
-2027-01-01T05:05:39Z,Bitstamp,Polygon,rare,2026-12-31T21:18:52Z,0,0,https://loopholetape.com/withdrawals/bitstamp
-2027-01-01T05:05:39Z,Bitstamp,Arbitrum,rare,2026-12-31T23:53:47Z,0,0,https://loopholetape.com/withdrawals/bitstamp
-2027-01-01T05:06:18Z,HTX,TRON,paying,2027-01-01T05:06:18Z,381,439,https://loopholetape.com/withdrawals/htx
-2027-01-01T05:05:39Z,HTX,Ethereum,paying,2027-01-01T05:05:35Z,39,51,https://loopholetape.com/withdrawals/htx
-2027-01-01T05:05:39Z,HTX,BNB Chain,paying,2027-01-01T04:20:43Z,2,6,https://loopholetape.com/withdrawals/htx
-2027-01-01T05:05:39Z,HTX,Arbitrum,paying,2027-01-01T04:52:14Z,3,1,https://loopholetape.com/withdrawals/htx
-2027-01-01T05:05:39Z,HTX,Solana,rare,2027-01-01T05:04:27Z,4,1,https://loopholetape.com/withdrawals/htx
-2027-01-01T05:05:39Z,HTX,Polygon,rare,2027-01-01T01:31:56Z,0,0,https://loopholetape.com/withdrawals/htx
-2027-01-01T05:05:39Z,HTX,Base,rare,2026-12-31T12:54:37Z,0,0,https://loopholetape.com/withdrawals/htx
-2027-01-01T05:05:39Z,Bitunix,BNB Chain,paying,2027-01-01T05:05:38Z,39,44,https://loopholetape.com/withdrawals/bitunix
-2027-01-01T05:05:39Z,Bitunix,TRON,paying,2027-01-01T05:03:30Z,15,19,https://loopholetape.com/withdrawals/bitunix
-2027-01-01T05:05:39Z,Bitunix,Solana,paying,2027-01-01T04:43:08Z,8,12,https://loopholetape.com/withdrawals/bitunix
-2027-01-01T05:05:39Z,Bitunix,Ethereum,paying,2027-01-01T04:55:23Z,8,8,https://loopholetape.com/withdrawals/bitunix
-2027-01-01T05:05:39Z,Bitunix,Polygon,idle,2027-01-01T03:55:42Z,0,2,https://loopholetape.com/withdrawals/bitunix
-2027-01-01T05:05:39Z,Bitunix,Arbitrum,paying,2027-01-01T04:59:48Z,1,2,https://loopholetape.com/withdrawals/bitunix
-2027-01-01T05:05:39Z,Bitunix,Base,rare,2027-01-01T02:10:22Z,0,1,https://loopholetape.com/withdrawals/bitunix
-2027-01-01T05:05:39Z,Gemini,Ethereum,paying,2027-01-01T04:42:47Z,1,2,https://loopholetape.com/withdrawals/gemini
-2027-01-01T05:05:39Z,Gemini,Base,rare,2027-01-01T04:43:43Z,2,0,https://loopholetape.com/withdrawals/gemini
-2027-01-01T05:05:39Z,Gemini,Arbitrum,rare,2027-01-01T02:39:44Z,0,0,https://loopholetape.com/withdrawals/gemini
-2027-01-01T05:05:39Z,Gemini,Polygon,rare,2027-01-01T01:32:10Z,0,0,https://loopholetape.com/withdrawals/gemini
-2027-01-01T05:05:39Z,Poloniex,TRON,paying,2027-01-01T04:57:42Z,6,12,https://loopholetape.com/withdrawals/poloniex
-2027-01-01T05:05:39Z,Poloniex,BNB Chain,paying,2027-01-01T04:48:17Z,2,6,https://loopholetape.com/withdrawals/poloniex
-2027-01-01T05:05:39Z,Poloniex,Ethereum,paying,2027-01-01T04:54:59Z,4,6,https://loopholetape.com/withdrawals/poloniex
-2027-01-01T05:05:39Z,Poloniex,Solana,paying,2027-01-01T05:02:06Z,1,2,https://loopholetape.com/withdrawals/poloniex
-2027-01-01T05:06:00Z,Upbit,TRON,paying,2027-01-01T05:06:00Z,404,413,https://loopholetape.com/withdrawals/upbit
-2027-01-01T05:05:39Z,Upbit,Ethereum,paying,2027-01-01T04:39:47Z,3,5,https://loopholetape.com/withdrawals/upbit
-2027-01-01T05:05:39Z,Bithumb,TRON,paying,2027-01-01T05:04:27Z,195,165,https://loopholetape.com/withdrawals/bithumb
-2027-01-01T05:05:39Z,Bithumb,Ethereum,paying,2027-01-01T04:35:35Z,4,5,https://loopholetape.com/withdrawals/bithumb
-2027-01-01T05:06:07Z,LBank,BNB Chain,paying,2027-01-01T05:06:07Z,134,171,https://loopholetape.com/withdrawals/lbank
-2027-01-01T05:05:39Z,LBank,Ethereum,paying,2027-01-01T04:49:59Z,3,6,https://loopholetape.com/withdrawals/lbank
-2027-01-01T05:05:39Z,LBank,Arbitrum,idle,2027-01-01T03:57:59Z,0,1,https://loopholetape.com/withdrawals/lbank
-2027-01-01T05:05:39Z,LBank,Polygon,idle,2027-01-01T03:28:02Z,0,1,https://loopholetape.com/withdrawals/lbank
-2027-01-01T05:05:39Z,Bitvavo,Ethereum,paying,2027-01-01T04:45:35Z,5,4,https://loopholetape.com/withdrawals/bitvavo
-2027-01-01T05:05:39Z,Bitfinex,TRON,paying,2027-01-01T05:03:03Z,7,8,https://loopholetape.com/withdrawals/bitfinex
-2027-01-01T05:05:39Z,Bitfinex,Ethereum,paying,2027-01-01T04:08:35Z,1,2,https://loopholetape.com/withdrawals/bitfinex
-2027-01-01T05:05:39Z,Bitfinex,Solana,paying,2027-01-01T04:40:32Z,1,1,https://loopholetape.com/withdrawals/bitfinex
-2027-01-01T05:05:39Z,Bitfinex,Polygon,rare,2027-01-01T05:00:24Z,1,0,https://loopholetape.com/withdrawals/bitfinex
-2027-01-01T05:05:39Z,Bitfinex,Arbitrum,rare,2026-12-31T10:35:18Z,0,0,https://loopholetape.com/withdrawals/bitfinex
-2027-01-01T05:05:39Z,Phemex,BNB Chain,idle,2027-01-01T02:25:01Z,0,1,https://loopholetape.com/withdrawals/phemex
-2027-01-01T05:05:39Z,Phemex,Ethereum,paying,2027-01-01T04:19:11Z,1,2,https://loopholetape.com/withdrawals/phemex
-2027-01-01T05:05:39Z,Phemex,TRON,rare,2026-12-31T23:32:03Z,0,1,https://loopholetape.com/withdrawals/phemex
-2027-01-01T05:05:39Z,Phemex,Arbitrum,rare,2027-01-01T04:41:00Z,1,0,https://loopholetape.com/withdrawals/phemex
-2027-01-01T05:05:39Z,Phemex,Polygon,rare,2027-01-01T01:57:01Z,0,0,https://loopholetape.com/withdrawals/phemex
-2027-01-01T05:05:39Z,Phemex,Base,rare,2026-12-31T23:27:01Z,0,0,https://loopholetape.com/withdrawals/phemex
-2027-01-01T05:05:39Z,Bitpanda,Ethereum,paying,2027-01-01T04:57:59Z,4,2,https://loopholetape.com/withdrawals/bitpanda
-2027-01-01T05:05:39Z,Bitpanda,BNB Chain,idle,2027-01-01T03:23:42Z,0,1,https://loopholetape.com/withdrawals/bitpanda
-2027-01-01T05:05:39Z,Bitpanda,Polygon,paying,2027-01-01T04:55:39Z,1,1,https://loopholetape.com/withdrawals/bitpanda
-2027-01-01T05:05:39Z,Bitpanda,Arbitrum,rare,2026-12-27T09:30:50Z,0,0,https://loopholetape.com/withdrawals/bitpanda
-2027-01-01T05:05:39Z,WhiteBIT,Ethereum,paying,2027-01-01T05:02:11Z,8,8,https://loopholetape.com/withdrawals/whitebit
-2027-01-01T05:05:39Z,WhiteBIT,Polygon,paying,2027-01-01T04:38:41Z,4,2,https://loopholetape.com/withdrawals/whitebit
-2027-01-01T05:05:39Z,WhiteBIT,BNB Chain,paying,2027-01-01T05:00:13Z,2,1,https://loopholetape.com/withdrawals/whitebit
-2027-01-01T05:05:39Z,WhiteBIT,Arbitrum,paying,2027-01-01T05:02:53Z,1,1,https://loopholetape.com/withdrawals/whitebit
-2027-01-01T05:05:39Z,BloFin,BNB Chain,paying,2027-01-01T05:04:02Z,12,15,https://loopholetape.com/withdrawals/blofin
-2027-01-01T05:05:39Z,BloFin,Solana,paying,2027-01-01T05:02:51Z,12,8,https://loopholetape.com/withdrawals/blofin
-2027-01-01T05:05:39Z,BloFin,TRON,paying,2027-01-01T05:03:33Z,3,4,https://loopholetape.com/withdrawals/blofin
-2027-01-01T05:05:39Z,BloFin,Ethereum,paying,2027-01-01T05:03:35Z,6,6,https://loopholetape.com/withdrawals/blofin
-2027-01-01T05:05:39Z,BloFin,Polygon,paying,2027-01-01T04:48:02Z,5,2,https://loopholetape.com/withdrawals/blofin
-2027-01-01T05:05:39Z,BloFin,Arbitrum,paying,2027-01-01T04:37:31Z,2,2,https://loopholetape.com/withdrawals/blofin
-2027-01-01T05:05:39Z,BloFin,Base,rare,2027-01-01T02:43:17Z,0,1,https://loopholetape.com/withdrawals/blofin
-2027-01-01T05:05:59Z,WEEX,BNB Chain,paying,2027-01-01T05:05:59Z,57,68,https://loopholetape.com/withdrawals/weex
-2027-01-01T05:06:03Z,WEEX,TRON,paying,2027-01-01T05:06:03Z,17,27,https://loopholetape.com/withdrawals/weex
-2027-01-01T05:05:39Z,WEEX,Solana,paying,2027-01-01T04:55:00Z,5,8,https://loopholetape.com/withdrawals/weex
-2027-01-01T05:05:39Z,WEEX,Ethereum,paying,2027-01-01T04:53:11Z,2,4,https://loopholetape.com/withdrawals/weex
-2027-01-01T05:05:39Z,WEEX,Arbitrum,paying,2027-01-01T04:54:59Z,4,3,https://loopholetape.com/withdrawals/weex
-2027-01-01T05:05:39Z,WEEX,Polygon,paying,2027-01-01T05:02:02Z,3,3,https://loopholetape.com/withdrawals/weex
-2027-01-01T05:05:39Z,WEEX,Base,rare,2026-12-31T19:32:00Z,0,0,https://loopholetape.com/withdrawals/weex
-2027-01-01T05:05:39Z,XT.com,BNB Chain,paying,2027-01-01T05:01:02Z,13,13,https://loopholetape.com/withdrawals/xt
-2027-01-01T05:05:39Z,XT.com,TRON,paying,2027-01-01T04:43:33Z,4,4,https://loopholetape.com/withdrawals/xt
-2027-01-01T05:05:39Z,XT.com,Polygon,paying,2027-01-01T04:31:23Z,4,3,https://loopholetape.com/withdrawals/xt
-2027-01-01T05:05:39Z,XT.com,Ethereum,rare,2027-01-01T03:46:59Z,0,1,https://loopholetape.com/withdrawals/xt
-2027-01-01T05:05:39Z,XT.com,Arbitrum,rare,2027-01-01T03:58:12Z,0,0,https://loopholetape.com/withdrawals/xt
-2027-01-01T05:05:39Z,XT.com,Base,rare,2027-01-01T04:32:52Z,1,0,https://loopholetape.com/withdrawals/xt
-2027-01-01T05:05:39Z,Bitso,Ethereum,paying,2027-01-01T05:02:23Z,34,35,https://loopholetape.com/withdrawals/bitso
-2027-01-01T05:05:39Z,Bitso,Polygon,paying,2027-01-01T05:05:06Z,8,18,https://loopholetape.com/withdrawals/bitso
-2027-01-01T05:05:39Z,Bitso,TRON,paying,2027-01-01T04:48:54Z,6,9,https://loopholetape.com/withdrawals/bitso
-2027-01-01T05:05:39Z,Bitso,Arbitrum,paying,2027-01-01T05:01:08Z,3,8,https://loopholetape.com/withdrawals/bitso
-2027-01-01T05:05:39Z,Bitso,Base,paying,2027-01-01T04:42:06Z,5,4,https://loopholetape.com/withdrawals/bitso
-2027-01-01T05:05:39Z,Pionex,BNB Chain,paying,2027-01-01T05:02:52Z,15,20,https://loopholetape.com/withdrawals/pionex
-2027-01-01T05:06:27Z,Pionex,TRON,paying,2027-01-01T05:06:27Z,6,12,https://loopholetape.com/withdrawals/pionex
-2027-01-01T05:05:39Z,Pionex,Ethereum,idle,2027-01-01T03:40:11Z,0,1,https://loopholetape.com/withdrawals/pionex
-2027-01-01T05:05:39Z,Pionex,Arbitrum,paying,2027-01-01T04:40:57Z,2,2,https://loopholetape.com/withdrawals/pionex
-2027-01-01T05:05:39Z,Pionex,Base,rare,2026-12-31T22:29:06Z,0,0,https://loopholetape.com/withdrawals/pionex
-2027-01-01T05:06:15Z,Indodax,BNB Chain,paying,2027-01-01T05:06:15Z,52,87,https://loopholetape.com/withdrawals/indodax
-2027-01-01T05:05:39Z,Indodax,Solana,paying,2027-01-01T05:03:26Z,32,19,https://loopholetape.com/withdrawals/indodax
-2027-01-01T05:05:39Z,Indodax,TRON,paying,2027-01-01T05:04:06Z,21,17,https://loopholetape.com/withdrawals/indodax
-2027-01-01T05:05:39Z,Indodax,Ethereum,paying,2027-01-01T05:04:11Z,6,8,https://loopholetape.com/withdrawals/indodax
-2027-01-01T05:05:39Z,Indodax,Polygon,rare,2027-01-01T03:11:47Z,0,2,https://loopholetape.com/withdrawals/indodax
-2027-01-01T05:05:39Z,Indodax,Base,rare,2027-01-01T04:34:47Z,1,1,https://loopholetape.com/withdrawals/indodax
-2027-01-01T05:05:47Z,CoinSpot,Ethereum,paying,2027-01-01T05:05:47Z,49,62,https://loopholetape.com/withdrawals/coinspot
-2027-01-01T05:05:39Z,CoinSpot,BNB Chain,paying,2027-01-01T05:05:23Z,22,20,https://loopholetape.com/withdrawals/coinspot
-2027-01-01T05:05:39Z,CoinSpot,Polygon,paying,2027-01-01T05:03:59Z,9,12,https://loopholetape.com/withdrawals/coinspot
-2027-01-01T05:05:39Z,CoinSpot,Base,rare,2027-01-01T04:04:27Z,0,1,https://loopholetape.com/withdrawals/coinspot
-2027-01-01T05:05:39Z,CoinSpot,Arbitrum,rare,2026-12-31T05:57:21Z,0,0,https://loopholetape.com/withdrawals/coinspot
-2027-01-01T05:05:39Z,Nexo,Ethereum,paying,2027-01-01T04:43:11Z,4,6,https://loopholetape.com/withdrawals/nexo
-2027-01-01T05:05:39Z,Nexo,Polygon,rare,2027-01-01T00:07:23Z,0,0,https://loopholetape.com/withdrawals/nexo
-2027-01-01T05:05:39Z,Nexo,BNB Chain,rare,2027-01-01T04:57:55Z,1,0,https://loopholetape.com/withdrawals/nexo
-2027-01-01T05:05:39Z,Nexo,Arbitrum,rare,2027-01-01T02:10:06Z,0,0,https://loopholetape.com/withdrawals/nexo
-2027-01-01T05:05:39Z,Nexo,Base,rare,2026-12-31T16:24:06Z,0,0,https://loopholetape.com/withdrawals/nexo
-2027-01-01T05:05:50Z,CoinW,BNB Chain,paying,2027-01-01T05:05:50Z,9,17,https://loopholetape.com/withdrawals/coinw
-2027-01-01T05:05:54Z,CoinW,TRON,paying,2027-01-01T05:05:54Z,19,16,https://loopholetape.com/withdrawals/coinw
-2027-01-01T05:05:39Z,CoinW,Polygon,paying,2027-01-01T05:04:26Z,4,2,https://loopholetape.com/withdrawals/coinw
-2027-01-01T05:05:39Z,CoinW,Ethereum,paying,2027-01-01T05:01:35Z,2,1,https://loopholetape.com/withdrawals/coinw
-2027-01-01T05:05:59Z,CoinW,Arbitrum,paying,2027-01-01T05:05:59Z,2,2,https://loopholetape.com/withdrawals/coinw
-2027-01-01T05:05:39Z,CoinW,Base,rare,2026-12-31T10:54:35Z,0,0,https://loopholetape.com/withdrawals/coinw
-2027-01-01T05:05:39Z,Luno,Ethereum,paying,2027-01-01T05:02:23Z,6,4,https://loopholetape.com/withdrawals/luno
-2027-01-01T05:05:39Z,Bitkub,BNB Chain,paying,2027-01-01T05:05:25Z,157,202,https://loopholetape.com/withdrawals/bitkub
-2027-01-01T05:05:39Z,Bitkub,Ethereum,paying,2027-01-01T04:59:23Z,11,12,https://loopholetape.com/withdrawals/bitkub
-2027-01-01T05:05:39Z,Bitkub,Polygon,paying,2027-01-01T05:01:42Z,11,14,https://loopholetape.com/withdrawals/bitkub
-2027-01-01T05:05:39Z,Bitkub,TRON,paying,2027-01-01T04:58:42Z,2,7,https://loopholetape.com/withdrawals/bitkub
-2027-01-01T05:05:39Z,Bitkub,Base,rare,2027-01-01T04:16:36Z,1,1,https://loopholetape.com/withdrawals/bitkub
-2027-01-01T05:05:39Z,Bitkub,Arbitrum,rare,2027-01-01T04:48:26Z,1,1,https://loopholetape.com/withdrawals/bitkub
-2027-01-01T05:05:39Z,Paribu,TRON,paying,2027-01-01T04:57:51Z,2,2,https://loopholetape.com/withdrawals/paribu
-2027-01-01T05:05:39Z,Paribu,Arbitrum,idle,2026-12-31T23:44:19Z,0,1,https://loopholetape.com/withdrawals/paribu
-2027-01-01T05:05:39Z,Paribu,Ethereum,idle,2027-01-01T02:22:23Z,0,1,https://loopholetape.com/withdrawals/paribu
-2027-01-01T05:05:39Z,Paribu,BNB Chain,rare,2026-12-30T09:45:27Z,0,0,https://loopholetape.com/withdrawals/paribu
-2027-01-01T05:05:42Z,HitBTC,Polygon,paying,2027-01-01T05:05:42Z,4,8,https://loopholetape.com/withdrawals/hitbtc
-2027-01-01T05:05:39Z,HitBTC,Ethereum,rare,2027-01-01T04:44:47Z,1,1,https://loopholetape.com/withdrawals/hitbtc
-2027-01-01T05:05:39Z,NonKYC,BNB Chain,paying,2027-01-01T04:26:29Z,1,5,https://loopholetape.com/withdrawals/nonkyc
-2027-01-01T05:05:39Z,NonKYC,Solana,rare,2027-01-01T05:04:30Z,2,1,https://loopholetape.com/withdrawals/nonkyc
-2027-01-01T05:05:39Z,NonKYC,Ethereum,rare,2027-01-01T03:55:59Z,0,1,https://loopholetape.com/withdrawals/nonkyc
-2027-01-01T05:05:39Z,NonKYC,TRON,rare,2026-12-31T20:36:00Z,0,0,https://loopholetape.com/withdrawals/nonkyc
-2027-01-01T05:05:39Z,NonKYC,Polygon,rare,2027-01-01T03:19:29Z,0,0,https://loopholetape.com/withdrawals/nonkyc
-2027-01-01T05:05:39Z,NonKYC,Arbitrum,rare,2027-01-01T01:43:58Z,0,0,https://loopholetape.com/withdrawals/nonkyc
-2027-01-01T05:05:39Z,NonKYC,Base,rare,2026-12-31T23:36:59Z,0,0,https://loopholetape.com/withdrawals/nonkyc
-2027-01-01T05:05:39Z,BtcTurk,Ethereum,paying,2027-01-01T04:56:59Z,4,2,https://loopholetape.com/withdrawals/btcturk
-2027-01-01T05:05:39Z,BtcTurk,Arbitrum,rare,2026-12-29T11:47:29Z,0,0,https://loopholetape.com/withdrawals/btcturk
-2027-01-01T05:05:39Z,BtcTurk,BNB Chain,rare,2026-12-31T07:10:34Z,0,0,https://loopholetape.com/withdrawals/btcturk
-2027-01-01T05:05:39Z,BtcTurk,Polygon,rare,2026-12-29T11:47:55Z,0,0,https://loopholetape.com/withdrawals/btcturk
-2027-01-01T05:05:39Z,BtcTurk,Base,rare,2026-12-29T11:47:40Z,0,0,https://loopholetape.com/withdrawals/btcturk
-2027-01-01T05:05:39Z,Binance.US,BNB Chain,paying,2027-01-01T04:53:40Z,3,7,https://loopholetape.com/withdrawals/binance-us
-2027-01-01T05:05:39Z,Binance.US,Ethereum,paying,2027-01-01T04:58:11Z,5,4,https://loopholetape.com/withdrawals/binance-us
-2027-01-01T05:05:39Z,Binance.US,Polygon,rare,2027-01-01T03:51:41Z,0,0,https://loopholetape.com/withdrawals/binance-us
-2027-01-01T05:05:39Z,VALR,Ethereum,paying,2027-01-01T04:08:35Z,1,4,https://loopholetape.com/withdrawals/valr
-2027-01-01T05:05:39Z,VALR,TRON,idle,2027-01-01T03:01:36Z,0,2,https://loopholetape.com/withdrawals/valr
-2027-01-01T05:05:39Z,VALR,Base,rare,2026-12-31T12:04:10Z,0,0,https://loopholetape.com/withdrawals/valr
-2027-01-01T05:05:39Z,VALR,Arbitrum,rare,2027-01-01T00:48:06Z,0,0,https://loopholetape.com/withdrawals/valr
-2027-01-01T05:05:39Z,Lemon,BNB Chain,paying,2027-01-01T05:05:21Z,40,59,https://loopholetape.com/withdrawals/lemon
-2027-01-01T05:05:39Z,Lemon,TRON,paying,2027-01-01T04:42:57Z,3,8,https://loopholetape.com/withdrawals/lemon
-2027-01-01T05:05:39Z,Lemon,Polygon,paying,2027-01-01T05:01:12Z,8,8,https://loopholetape.com/withdrawals/lemon
-2027-01-01T05:05:39Z,Lemon,Ethereum,paying,2027-01-01T04:54:35Z,15,9,https://loopholetape.com/withdrawals/lemon
-2027-01-01T05:05:39Z,Lemon,Arbitrum,rare,2027-01-01T02:51:43Z,0,0,https://loopholetape.com/withdrawals/lemon
-2027-01-01T05:05:39Z,Lemon,Base,rare,2027-01-01T04:30:55Z,1,0,https://loopholetape.com/withdrawals/lemon
-2027-01-01T05:05:43Z,MaiCoin,BNB Chain,paying,2027-01-01T05:05:43Z,38,46,https://loopholetape.com/withdrawals/maicoin
-2027-01-01T05:05:39Z,MaiCoin,Ethereum,paying,2027-01-01T05:05:11Z,11,8,https://loopholetape.com/withdrawals/maicoin
-2027-01-01T05:05:39Z,MaiCoin,Polygon,paying,2027-01-01T04:29:00Z,6,7,https://loopholetape.com/withdrawals/maicoin
-2027-01-01T05:05:39Z,MaiCoin,Arbitrum,paying,2027-01-01T04:41:12Z,2,4,https://loopholetape.com/withdrawals/maicoin
-2027-01-01T05:05:39Z,MAX,BNB Chain,paying,2027-01-01T04:51:28Z,5,8,https://loopholetape.com/withdrawals/max
-2027-01-01T05:05:39Z,MAX,Polygon,rare,2027-01-01T04:09:30Z,1,1,https://loopholetape.com/withdrawals/max
-2027-01-01T05:05:39Z,MAX,Ethereum,rare,2027-01-01T04:29:59Z,2,1,https://loopholetape.com/withdrawals/max
-2027-01-01T05:05:39Z,MAX,Arbitrum,rare,2027-01-01T04:31:52Z,1,0,https://loopholetape.com/withdrawals/max
-2027-01-01T05:06:00Z,BitoPro,BNB Chain,paying,2027-01-01T05:06:00Z,49,56,https://loopholetape.com/withdrawals/bitopro
-2027-01-01T05:05:39Z,BitoPro,Ethereum,paying,2027-01-01T05:02:11Z,7,6,https://loopholetape.com/withdrawals/bitopro
-2027-01-01T05:05:39Z,BitoPro,Polygon,rare,2026-12-31T14:42:21Z,0,0,https://loopholetape.com/withdrawals/bitopro
-2027-01-01T05:06:16Z,Hotcoin,BNB Chain,paying,2027-01-01T05:06:16Z,26,39,https://loopholetape.com/withdrawals/hotcoin
-2027-01-01T05:05:39Z,Hotcoin,Polygon,rare,2027-01-01T04:55:47Z,2,2,https://loopholetape.com/withdrawals/hotcoin
-2027-01-01T05:05:39Z,Hotcoin,Arbitrum,rare,2027-01-01T04:17:23Z,1,0,https://loopholetape.com/withdrawals/hotcoin
-2027-01-01T05:05:39Z,Hotcoin,Solana,rare,2027-01-01T04:26:01Z,2,1,https://loopholetape.com/withdrawals/hotcoin
-2027-01-01T05:05:39Z,Hotcoin,Ethereum,rare,2027-01-01T02:25:23Z,0,0,https://loopholetape.com/withdrawals/hotcoin
-2027-01-01T05:05:39Z,Hotcoin,TRON,rare,2026-12-31T16:56:06Z,0,0,https://loopholetape.com/withdrawals/hotcoin
-2027-01-01T05:05:39Z,Shakepay,Ethereum,paying,2027-01-01T05:04:47Z,30,26,https://loopholetape.com/withdrawals/shakepay
-2027-01-01T05:05:39Z,Shakepay,Arbitrum,rare,2027-01-01T00:00:22Z,0,0,https://loopholetape.com/withdrawals/shakepay
-2027-01-01T05:05:39Z,Shakepay,Base,rare,2027-01-01T00:00:49Z,0,0,https://loopholetape.com/withdrawals/shakepay
-2027-01-01T05:05:39Z,Shakepay,Polygon,rare,2027-01-01T00:00:38Z,0,0,https://loopholetape.com/withdrawals/shakepay
-2027-01-01T05:05:39Z,Coinhako,Ethereum,paying,2027-01-01T04:12:47Z,2,3,https://loopholetape.com/withdrawals/coinhako
-2027-01-01T05:05:39Z,Coins.ph,Ethereum,paying,2027-01-01T04:36:11Z,2,2,https://loopholetape.com/withdrawals/coins-ph
-2027-01-01T05:05:39Z,Coins.ph,BNB Chain,rare,2027-01-01T03:15:01Z,0,1,https://loopholetape.com/withdrawals/coins-ph
-2027-01-01T05:05:39Z,Coins.ph,Arbitrum,rare,2027-01-01T03:15:01Z,0,0,https://loopholetape.com/withdrawals/coins-ph
-2027-01-01T05:05:39Z,OSL,TRON,paying,2027-01-01T05:04:18Z,7,9,https://loopholetape.com/withdrawals/osl
-2027-01-01T05:05:39Z,OSL,BNB Chain,rare,2027-01-01T05:00:17Z,3,3,https://loopholetape.com/withdrawals/osl
-2027-01-01T05:05:39Z,OSL,Ethereum,rare,2027-01-01T04:27:11Z,2,1,https://loopholetape.com/withdrawals/osl
-2027-01-01T05:05:39Z,OSL,Solana,rare,2027-01-01T04:07:03Z,1,1,https://loopholetape.com/withdrawals/osl
-2027-01-01T05:05:39Z,OSL,Polygon,rare,2026-12-25T11:52:11Z,0,0,https://loopholetape.com/withdrawals/osl
-2027-01-01T05:05:39Z,SwissBorg,Solana,idle,2027-01-01T03:49:55Z,0,3,https://loopholetape.com/withdrawals/swissborg
-2027-01-01T05:05:39Z,SwissBorg,Ethereum,rare,2027-01-01T01:26:35Z,0,0,https://loopholetape.com/withdrawals/swissborg
-2027-01-01T05:05:39Z,SwissBorg,Arbitrum,rare,2026-12-31T15:32:40Z,0,0,https://loopholetape.com/withdrawals/swissborg
-2027-01-01T05:05:39Z,SwissBorg,Polygon,rare,2026-12-31T20:37:26Z,0,0,https://loopholetape.com/withdrawals/swissborg
-2027-01-01T05:05:39Z,SwissBorg,Base,rare,2026-12-31T18:57:39Z,0,0,https://loopholetape.com/withdrawals/swissborg
-2027-01-01T05:05:39Z,Binance,Bitcoin,paying,2027-01-01T04:51:17Z,,,https://loopholetape.com/withdrawals/binance
-2027-01-01T05:05:39Z,Kraken,Bitcoin,paying,2027-01-01T04:51:17Z,,,https://loopholetape.com/withdrawals/kraken
-2027-01-01T05:05:39Z,Coinbase,Bitcoin,paying,2027-01-01T04:42:40Z,,,https://loopholetape.com/withdrawals/coinbase
-2027-01-01T05:05:39Z,OKX,Bitcoin,paying,2027-01-01T04:51:17Z,,,https://loopholetape.com/withdrawals/okx
-2027-01-01T05:05:39Z,Bybit,Bitcoin,paying,2027-01-01T04:51:17Z,,,https://loopholetape.com/withdrawals/bybit
-2027-01-01T05:05:39Z,Crypto.com,Bitcoin,paying,2027-01-01T04:51:17Z,,,https://loopholetape.com/withdrawals/crypto-com
-2027-01-01T05:05:39Z,Bitget,Bitcoin,paying,2027-01-01T04:51:17Z,,,https://loopholetape.com/withdrawals/bitget
-2027-01-01T05:05:39Z,Gate,Bitcoin,rare,2027-01-01T04:51:17Z,,,https://loopholetape.com/withdrawals/gate
-2027-01-01T05:05:39Z,Revolut,Bitcoin,paying,2027-01-01T04:51:17Z,,,https://loopholetape.com/withdrawals/revolut
-2027-01-01T05:05:39Z,HTX,Bitcoin,paying,2027-01-01T04:42:40Z,,,https://loopholetape.com/withdrawals/htx
-2027-01-01T05:05:39Z,Gemini,Bitcoin,rare,2027-01-01T04:51:17Z,,,https://loopholetape.com/withdrawals/gemini
-2027-01-01T05:05:39Z,Poloniex,Bitcoin,rare,2027-01-01T04:42:40Z,,,https://loopholetape.com/withdrawals/poloniex
-2027-01-01T05:05:39Z,Bitvavo,Bitcoin,paying,2027-01-01T04:51:17Z,,,https://loopholetape.com/withdrawals/bitvavo
-2027-01-01T05:05:39Z,Bitfinex,Bitcoin,rare,2027-01-01T03:31:49Z,,,https://loopholetape.com/withdrawals/bitfinex
-2027-01-01T05:05:39Z,Phemex,Bitcoin,rare,2027-01-01T03:02:39Z,,,https://loopholetape.com/withdrawals/phemex
-2027-01-01T05:05:39Z,WhiteBIT,Bitcoin,rare,2027-01-01T03:15:16Z,,,https://loopholetape.com/withdrawals/whitebit
-2027-01-01T05:05:39Z,BloFin,Bitcoin,rare,2027-01-01T04:30:10Z,,,https://loopholetape.com/withdrawals/blofin
-2027-01-01T05:05:39Z,WEEX,Bitcoin,rare,2027-01-01T01:05:09Z,,,https://loopholetape.com/withdrawals/weex
-2027-01-01T05:05:39Z,Pionex,Bitcoin,rare,2027-01-01T00:55:28Z,,,https://loopholetape.com/withdrawals/pionex
-2027-01-01T05:05:39Z,CoinSpot,Bitcoin,paying,2027-01-01T04:51:17Z,,,https://loopholetape.com/withdrawals/coinspot
-2027-01-01T05:05:39Z,CoinW,Bitcoin,rare,2026-12-31T23:17:57Z,,,https://loopholetape.com/withdrawals/coinw
-2027-01-01T05:05:39Z,NonKYC,Bitcoin,rare,2027-01-01T03:02:39Z,,,https://loopholetape.com/withdrawals/nonkyc
-2027-01-01T05:05:39Z,OSL,Bitcoin,rare,2026-12-31T20:43:53Z,,,https://loopholetape.com/withdrawals/osl
-2027-01-01T05:05:39Z,SwissBorg,Bitcoin,rare,2027-01-01T04:51:17Z,,,https://loopholetape.com/withdrawals/swissborg
+2027-01-01T06:06:11Z,Binance,BNB Chain,paying,2027-01-01T06:06:11Z,7981,9856,https://loopholetape.com/withdrawals/binance
+2027-01-01T06:06:30Z,Binance,TRON,paying,2027-01-01T06:06:30Z,3002,3835,https://loopholetape.com/withdrawals/binance
+2027-01-01T06:05:59Z,Binance,Ethereum,paying,2027-01-01T06:05:59Z,878,1061,https://loopholetape.com/withdrawals/binance
+2027-01-01T06:05:40Z,Binance,Solana,paying,2027-01-01T06:05:39Z,686,738,https://loopholetape.com/withdrawals/binance
+2027-01-01T06:05:47Z,Binance,Polygon,paying,2027-01-01T06:05:47Z,221,362,https://loopholetape.com/withdrawals/binance
+2027-01-01T06:06:21Z,Binance,Arbitrum,paying,2027-01-01T06:06:21Z,104,125,https://loopholetape.com/withdrawals/binance
+2027-01-01T06:05:40Z,Binance,Base,paying,2027-01-01T06:04:47Z,42,58,https://loopholetape.com/withdrawals/binance
+2027-01-01T06:05:40Z,Kraken,Solana,paying,2027-01-01T06:05:37Z,507,503,https://loopholetape.com/withdrawals/kraken
+2027-01-01T06:05:59Z,Kraken,Ethereum,paying,2027-01-01T06:05:59Z,186,185,https://loopholetape.com/withdrawals/kraken
+2027-01-01T06:05:40Z,Kraken,Polygon,paying,2027-01-01T06:00:15Z,14,18,https://loopholetape.com/withdrawals/kraken
+2027-01-01T06:05:40Z,Kraken,Base,paying,2027-01-01T06:04:44Z,13,12,https://loopholetape.com/withdrawals/kraken
+2027-01-01T06:05:40Z,Kraken,Arbitrum,paying,2027-01-01T06:01:21Z,6,11,https://loopholetape.com/withdrawals/kraken
+2027-01-01T06:06:12Z,Coinbase,Base,paying,2027-01-01T06:06:12Z,665,655,https://loopholetape.com/withdrawals/coinbase
+2027-01-01T06:05:47Z,Coinbase,Ethereum,paying,2027-01-01T06:05:47Z,726,799,https://loopholetape.com/withdrawals/coinbase
+2027-01-01T06:05:40Z,Coinbase,Solana,paying,2027-01-01T06:05:31Z,752,654,https://loopholetape.com/withdrawals/coinbase
+2027-01-01T06:06:20Z,Coinbase,Polygon,paying,2027-01-01T06:06:20Z,220,217,https://loopholetape.com/withdrawals/coinbase
+2027-01-01T06:05:40Z,Coinbase,Arbitrum,paying,2027-01-01T06:04:08Z,30,38,https://loopholetape.com/withdrawals/coinbase
+2027-01-01T06:06:21Z,OKX,TRON,paying,2027-01-01T06:06:21Z,2584,3168,https://loopholetape.com/withdrawals/okx
+2027-01-01T06:05:47Z,OKX,Ethereum,paying,2027-01-01T06:05:47Z,1033,1186,https://loopholetape.com/withdrawals/okx
+2027-01-01T06:05:40Z,OKX,Solana,paying,2027-01-01T06:05:15Z,386,368,https://loopholetape.com/withdrawals/okx
+2027-01-01T06:06:20Z,OKX,Polygon,paying,2027-01-01T06:06:20Z,252,323,https://loopholetape.com/withdrawals/okx
+2027-01-01T06:06:07Z,OKX,Arbitrum,paying,2027-01-01T06:06:07Z,172,210,https://loopholetape.com/withdrawals/okx
+2027-01-01T06:05:40Z,OKX,Base,paying,2027-01-01T06:05:30Z,30,33,https://loopholetape.com/withdrawals/okx
+2027-01-01T06:05:40Z,OKX,BNB Chain,paying,2027-01-01T06:05:40Z,9,8,https://loopholetape.com/withdrawals/okx
+2027-01-01T06:06:30Z,Bybit,TRON,paying,2027-01-01T06:06:30Z,610,896,https://loopholetape.com/withdrawals/bybit
+2027-01-01T06:06:16Z,Bybit,BNB Chain,paying,2027-01-01T06:06:16Z,634,875,https://loopholetape.com/withdrawals/bybit
+2027-01-01T06:05:40Z,Bybit,Solana,paying,2027-01-01T06:05:14Z,241,285,https://loopholetape.com/withdrawals/bybit
+2027-01-01T06:05:59Z,Bybit,Ethereum,paying,2027-01-01T06:05:59Z,118,137,https://loopholetape.com/withdrawals/bybit
+2027-01-01T06:05:45Z,Bybit,Polygon,paying,2027-01-01T06:05:45Z,143,143,https://loopholetape.com/withdrawals/bybit
+2027-01-01T06:06:26Z,Bybit,Arbitrum,paying,2027-01-01T06:06:26Z,49,64,https://loopholetape.com/withdrawals/bybit
+2027-01-01T06:05:40Z,Bybit,Base,paying,2027-01-01T05:51:02Z,9,13,https://loopholetape.com/withdrawals/bybit
+2027-01-01T06:05:40Z,Crypto.com,Solana,paying,2027-01-01T06:05:32Z,269,251,https://loopholetape.com/withdrawals/crypto-com
+2027-01-01T06:05:40Z,Crypto.com,Ethereum,paying,2027-01-01T06:01:23Z,53,43,https://loopholetape.com/withdrawals/crypto-com
+2027-01-01T06:06:05Z,Crypto.com,Polygon,paying,2027-01-01T06:06:05Z,16,17,https://loopholetape.com/withdrawals/crypto-com
+2027-01-01T06:05:40Z,Crypto.com,Arbitrum,paying,2027-01-01T05:28:36Z,1,3,https://loopholetape.com/withdrawals/crypto-com
+2027-01-01T06:05:40Z,Crypto.com,Base,rare,2026-12-31T18:33:37Z,0,0,https://loopholetape.com/withdrawals/crypto-com
+2027-01-01T06:05:40Z,Crypto.com,BNB Chain,rare,2026-12-28T11:17:53Z,0,0,https://loopholetape.com/withdrawals/crypto-com
+2027-01-01T06:06:04Z,Bitget,BNB Chain,paying,2027-01-01T06:06:04Z,445,563,https://loopholetape.com/withdrawals/bitget
+2027-01-01T06:06:27Z,Bitget,TRON,paying,2027-01-01T06:06:27Z,206,231,https://loopholetape.com/withdrawals/bitget
+2027-01-01T06:05:40Z,Bitget,Solana,paying,2027-01-01T06:04:03Z,55,67,https://loopholetape.com/withdrawals/bitget
+2027-01-01T06:05:40Z,Bitget,Ethereum,paying,2027-01-01T06:04:35Z,32,39,https://loopholetape.com/withdrawals/bitget
+2027-01-01T06:05:40Z,Bitget,Polygon,paying,2027-01-01T05:58:33Z,10,11,https://loopholetape.com/withdrawals/bitget
+2027-01-01T06:05:40Z,Bitget,Arbitrum,paying,2027-01-01T05:57:00Z,8,16,https://loopholetape.com/withdrawals/bitget
+2027-01-01T06:05:40Z,Bitget,Base,paying,2027-01-01T05:56:04Z,19,5,https://loopholetape.com/withdrawals/bitget
+2027-01-01T06:05:40Z,KuCoin,TRON,paying,2027-01-01T06:00:26Z,41,58,https://loopholetape.com/withdrawals/kucoin
+2027-01-01T06:06:18Z,KuCoin,BNB Chain,paying,2027-01-01T06:06:18Z,50,62,https://loopholetape.com/withdrawals/kucoin
+2027-01-01T06:05:40Z,KuCoin,Solana,paying,2027-01-01T06:03:18Z,20,25,https://loopholetape.com/withdrawals/kucoin
+2027-01-01T06:05:40Z,KuCoin,Polygon,paying,2027-01-01T05:47:08Z,7,9,https://loopholetape.com/withdrawals/kucoin
+2027-01-01T06:05:40Z,KuCoin,Ethereum,paying,2027-01-01T05:52:59Z,2,7,https://loopholetape.com/withdrawals/kucoin
+2027-01-01T06:05:40Z,KuCoin,Arbitrum,paying,2027-01-01T06:00:37Z,6,5,https://loopholetape.com/withdrawals/kucoin
+2027-01-01T06:05:40Z,KuCoin,Base,paying,2027-01-01T05:11:21Z,1,2,https://loopholetape.com/withdrawals/kucoin
+2027-01-01T06:06:08Z,MEXC,BNB Chain,paying,2027-01-01T06:06:08Z,130,191,https://loopholetape.com/withdrawals/mexc
+2027-01-01T06:06:06Z,MEXC,TRON,paying,2027-01-01T06:06:06Z,69,100,https://loopholetape.com/withdrawals/mexc
+2027-01-01T06:05:40Z,MEXC,Solana,paying,2027-01-01T06:05:02Z,64,64,https://loopholetape.com/withdrawals/mexc
+2027-01-01T06:05:40Z,MEXC,Ethereum,paying,2027-01-01T06:04:11Z,29,44,https://loopholetape.com/withdrawals/mexc
+2027-01-01T06:05:40Z,MEXC,Polygon,paying,2027-01-01T06:03:03Z,12,15,https://loopholetape.com/withdrawals/mexc
+2027-01-01T06:05:40Z,MEXC,Arbitrum,paying,2027-01-01T06:03:01Z,6,10,https://loopholetape.com/withdrawals/mexc
+2027-01-01T06:05:40Z,MEXC,Base,paying,2027-01-01T05:41:01Z,5,6,https://loopholetape.com/withdrawals/mexc
+2027-01-01T06:06:21Z,BingX,BNB Chain,paying,2027-01-01T06:06:21Z,284,414,https://loopholetape.com/withdrawals/bingx
+2027-01-01T06:06:30Z,BingX,TRON,paying,2027-01-01T06:06:30Z,107,167,https://loopholetape.com/withdrawals/bingx
+2027-01-01T06:05:40Z,BingX,Ethereum,paying,2027-01-01T06:04:35Z,18,26,https://loopholetape.com/withdrawals/bingx
+2027-01-01T06:05:40Z,BingX,Arbitrum,paying,2027-01-01T05:58:04Z,8,17,https://loopholetape.com/withdrawals/bingx
+2027-01-01T06:05:40Z,BingX,Polygon,paying,2027-01-01T06:02:24Z,5,12,https://loopholetape.com/withdrawals/bingx
+2027-01-01T06:05:40Z,BingX,Base,paying,2027-01-01T05:52:35Z,1,3,https://loopholetape.com/withdrawals/bingx
+2027-01-01T06:06:18Z,Gate,TRON,paying,2027-01-01T06:06:18Z,359,367,https://loopholetape.com/withdrawals/gate
+2027-01-01T06:06:15Z,Gate,BNB Chain,paying,2027-01-01T06:06:15Z,326,390,https://loopholetape.com/withdrawals/gate
+2027-01-01T06:05:40Z,Gate,Base,paying,2027-01-01T06:05:37Z,22,33,https://loopholetape.com/withdrawals/gate
+2027-01-01T06:06:15Z,Gate,Polygon,paying,2027-01-01T06:06:15Z,34,53,https://loopholetape.com/withdrawals/gate
+2027-01-01T06:05:40Z,Gate,Ethereum,paying,2027-01-01T06:04:47Z,39,45,https://loopholetape.com/withdrawals/gate
+2027-01-01T06:05:40Z,Gate,Arbitrum,paying,2027-01-01T06:03:35Z,49,43,https://loopholetape.com/withdrawals/gate
+2027-01-01T06:05:47Z,Revolut,Ethereum,paying,2027-01-01T06:05:47Z,35,29,https://loopholetape.com/withdrawals/revolut
+2027-01-01T06:05:40Z,Revolut,Polygon,paying,2027-01-01T06:01:02Z,12,6,https://loopholetape.com/withdrawals/revolut
+2027-01-01T06:05:40Z,Revolut,Arbitrum,paying,2027-01-01T05:56:58Z,1,2,https://loopholetape.com/withdrawals/revolut
+2027-01-01T06:05:40Z,Robinhood,Ethereum,paying,2027-01-01T06:04:59Z,34,32,https://loopholetape.com/withdrawals/robinhood
+2027-01-01T06:06:23Z,Robinhood,Base,paying,2027-01-01T06:06:23Z,16,13,https://loopholetape.com/withdrawals/robinhood
+2027-01-01T06:05:40Z,Robinhood,Polygon,paying,2027-01-01T05:58:44Z,11,10,https://loopholetape.com/withdrawals/robinhood
+2027-01-01T06:05:40Z,Robinhood,Arbitrum,paying,2027-01-01T05:57:25Z,6,4,https://loopholetape.com/withdrawals/robinhood
+2027-01-01T06:05:40Z,Uphold,Ethereum,paying,2027-01-01T06:05:35Z,21,17,https://loopholetape.com/withdrawals/uphold
+2027-01-01T06:05:40Z,Bitstamp,Solana,paying,2027-01-01T06:02:49Z,5,4,https://loopholetape.com/withdrawals/bitstamp
+2027-01-01T06:05:40Z,Bitstamp,Ethereum,paying,2027-01-01T06:05:11Z,1,2,https://loopholetape.com/withdrawals/bitstamp
+2027-01-01T06:05:40Z,Bitstamp,TRON,rare,2026-12-31T19:39:27Z,0,0,https://loopholetape.com/withdrawals/bitstamp
+2027-01-01T06:05:40Z,Bitstamp,Polygon,rare,2026-12-31T21:18:52Z,0,0,https://loopholetape.com/withdrawals/bitstamp
+2027-01-01T06:05:40Z,Bitstamp,Arbitrum,rare,2026-12-31T23:53:47Z,0,0,https://loopholetape.com/withdrawals/bitstamp
+2027-01-01T06:06:27Z,HTX,TRON,paying,2027-01-01T06:06:27Z,413,465,https://loopholetape.com/withdrawals/htx
+2027-01-01T06:05:47Z,HTX,Ethereum,paying,2027-01-01T06:05:47Z,61,57,https://loopholetape.com/withdrawals/htx
+2027-01-01T06:05:40Z,HTX,BNB Chain,idle,2027-01-01T04:20:43Z,0,6,https://loopholetape.com/withdrawals/htx
+2027-01-01T06:05:40Z,HTX,Arbitrum,paying,2027-01-01T05:55:17Z,2,2,https://loopholetape.com/withdrawals/htx
+2027-01-01T06:05:40Z,HTX,Solana,rare,2027-01-01T05:46:19Z,11,2,https://loopholetape.com/withdrawals/htx
+2027-01-01T06:05:40Z,HTX,Polygon,rare,2027-01-01T01:31:56Z,0,1,https://loopholetape.com/withdrawals/htx
+2027-01-01T06:05:40Z,HTX,Base,rare,2026-12-31T12:54:37Z,0,0,https://loopholetape.com/withdrawals/htx
+2027-01-01T06:05:40Z,Bitunix,BNB Chain,paying,2027-01-01T06:04:24Z,32,45,https://loopholetape.com/withdrawals/bitunix
+2027-01-01T06:05:40Z,Bitunix,TRON,paying,2027-01-01T06:05:30Z,14,19,https://loopholetape.com/withdrawals/bitunix
+2027-01-01T06:05:40Z,Bitunix,Solana,paying,2027-01-01T06:02:18Z,3,12,https://loopholetape.com/withdrawals/bitunix
+2027-01-01T06:05:40Z,Bitunix,Ethereum,paying,2027-01-01T06:00:23Z,4,8,https://loopholetape.com/withdrawals/bitunix
+2027-01-01T06:05:40Z,Bitunix,Polygon,paying,2027-01-01T05:11:30Z,1,2,https://loopholetape.com/withdrawals/bitunix
+2027-01-01T06:05:40Z,Bitunix,Arbitrum,paying,2027-01-01T05:53:35Z,1,1,https://loopholetape.com/withdrawals/bitunix
+2027-01-01T06:05:40Z,Bitunix,Base,rare,2027-01-01T05:35:51Z,2,1,https://loopholetape.com/withdrawals/bitunix
+2027-01-01T06:05:40Z,Gemini,Ethereum,paying,2027-01-01T05:30:11Z,4,2,https://loopholetape.com/withdrawals/gemini
+2027-01-01T06:05:40Z,Gemini,Base,rare,2027-01-01T04:43:43Z,0,0,https://loopholetape.com/withdrawals/gemini
+2027-01-01T06:05:40Z,Gemini,Arbitrum,rare,2027-01-01T02:39:44Z,0,0,https://loopholetape.com/withdrawals/gemini
+2027-01-01T06:05:40Z,Gemini,Polygon,rare,2027-01-01T05:43:06Z,1,0,https://loopholetape.com/withdrawals/gemini
+2027-01-01T06:06:09Z,Poloniex,TRON,paying,2027-01-01T06:06:09Z,5,13,https://loopholetape.com/withdrawals/poloniex
+2027-01-01T06:05:40Z,Poloniex,BNB Chain,paying,2027-01-01T05:54:16Z,2,6,https://loopholetape.com/withdrawals/poloniex
+2027-01-01T06:05:40Z,Poloniex,Ethereum,paying,2027-01-01T06:03:59Z,7,6,https://loopholetape.com/withdrawals/poloniex
+2027-01-01T06:05:40Z,Poloniex,Solana,paying,2027-01-01T05:42:17Z,3,4,https://loopholetape.com/withdrawals/poloniex
+2027-01-01T06:05:45Z,Upbit,TRON,paying,2027-01-01T06:05:45Z,423,417,https://loopholetape.com/withdrawals/upbit
+2027-01-01T06:05:40Z,Upbit,Ethereum,paying,2027-01-01T05:51:59Z,4,6,https://loopholetape.com/withdrawals/upbit
+2027-01-01T06:05:40Z,Bithumb,TRON,paying,2027-01-01T06:04:00Z,200,155,https://loopholetape.com/withdrawals/bithumb
+2027-01-01T06:05:40Z,Bithumb,Ethereum,paying,2027-01-01T05:54:35Z,8,5,https://loopholetape.com/withdrawals/bithumb
+2027-01-01T06:06:02Z,LBank,BNB Chain,paying,2027-01-01T06:06:02Z,134,195,https://loopholetape.com/withdrawals/lbank
+2027-01-01T06:05:40Z,LBank,Ethereum,paying,2027-01-01T05:48:11Z,1,5,https://loopholetape.com/withdrawals/lbank
+2027-01-01T06:05:40Z,LBank,Arbitrum,idle,2027-01-01T03:57:59Z,0,1,https://loopholetape.com/withdrawals/lbank
+2027-01-01T06:05:40Z,LBank,Polygon,idle,2027-01-01T03:28:02Z,0,1,https://loopholetape.com/withdrawals/lbank
+2027-01-01T06:05:40Z,Bitvavo,Ethereum,paying,2027-01-01T05:42:47Z,5,5,https://loopholetape.com/withdrawals/bitvavo
+2027-01-01T06:05:40Z,Bitfinex,TRON,paying,2027-01-01T06:03:48Z,5,7,https://loopholetape.com/withdrawals/bitfinex
+2027-01-01T06:05:40Z,Bitfinex,Ethereum,paying,2027-01-01T05:26:23Z,3,3,https://loopholetape.com/withdrawals/bitfinex
+2027-01-01T06:05:40Z,Bitfinex,Solana,paying,2027-01-01T05:23:19Z,2,2,https://loopholetape.com/withdrawals/bitfinex
+2027-01-01T06:05:40Z,Bitfinex,Polygon,rare,2027-01-01T05:00:24Z,0,0,https://loopholetape.com/withdrawals/bitfinex
+2027-01-01T06:05:40Z,Bitfinex,Arbitrum,rare,2026-12-31T10:35:18Z,0,0,https://loopholetape.com/withdrawals/bitfinex
+2027-01-01T06:05:40Z,Phemex,BNB Chain,idle,2027-01-01T02:25:01Z,0,2,https://loopholetape.com/withdrawals/phemex
+2027-01-01T06:05:40Z,Phemex,Ethereum,idle,2027-01-01T04:19:11Z,0,1,https://loopholetape.com/withdrawals/phemex
+2027-01-01T06:05:40Z,Phemex,TRON,rare,2026-12-31T23:32:03Z,0,0,https://loopholetape.com/withdrawals/phemex
+2027-01-01T06:05:40Z,Phemex,Arbitrum,rare,2027-01-01T04:41:00Z,0,0,https://loopholetape.com/withdrawals/phemex
+2027-01-01T06:05:40Z,Phemex,Polygon,rare,2027-01-01T05:45:00Z,1,0,https://loopholetape.com/withdrawals/phemex
+2027-01-01T06:05:40Z,Phemex,Base,rare,2026-12-31T23:27:01Z,0,0,https://loopholetape.com/withdrawals/phemex
+2027-01-01T06:05:40Z,Bitpanda,Ethereum,paying,2027-01-01T05:46:47Z,2,2,https://loopholetape.com/withdrawals/bitpanda
+2027-01-01T06:05:40Z,Bitpanda,BNB Chain,paying,2027-01-01T05:53:45Z,1,2,https://loopholetape.com/withdrawals/bitpanda
+2027-01-01T06:05:40Z,Bitpanda,Polygon,paying,2027-01-01T05:37:39Z,1,1,https://loopholetape.com/withdrawals/bitpanda
+2027-01-01T06:05:40Z,Bitpanda,Arbitrum,rare,2026-12-27T09:30:50Z,0,0,https://loopholetape.com/withdrawals/bitpanda
+2027-01-01T06:05:40Z,WhiteBIT,Ethereum,paying,2027-01-01T06:01:47Z,6,10,https://loopholetape.com/withdrawals/whitebit
+2027-01-01T06:05:40Z,WhiteBIT,Polygon,paying,2027-01-01T06:01:41Z,2,3,https://loopholetape.com/withdrawals/whitebit
+2027-01-01T06:05:40Z,WhiteBIT,BNB Chain,paying,2027-01-01T06:01:14Z,1,1,https://loopholetape.com/withdrawals/whitebit
+2027-01-01T06:05:40Z,WhiteBIT,Arbitrum,paying,2027-01-01T05:36:50Z,2,2,https://loopholetape.com/withdrawals/whitebit
+2027-01-01T06:05:40Z,BloFin,BNB Chain,paying,2027-01-01T06:04:32Z,23,19,https://loopholetape.com/withdrawals/blofin
+2027-01-01T06:05:40Z,BloFin,Solana,paying,2027-01-01T05:58:31Z,7,9,https://loopholetape.com/withdrawals/blofin
+2027-01-01T06:05:40Z,BloFin,TRON,paying,2027-01-01T05:13:39Z,1,5,https://loopholetape.com/withdrawals/blofin
+2027-01-01T06:05:59Z,BloFin,Ethereum,paying,2027-01-01T06:05:59Z,1,5,https://loopholetape.com/withdrawals/blofin
+2027-01-01T06:05:40Z,BloFin,Polygon,paying,2027-01-01T05:48:57Z,2,2,https://loopholetape.com/withdrawals/blofin
+2027-01-01T06:05:40Z,BloFin,Arbitrum,paying,2027-01-01T05:39:42Z,1,2,https://loopholetape.com/withdrawals/blofin
+2027-01-01T06:05:40Z,BloFin,Base,rare,2027-01-01T05:27:33Z,1,1,https://loopholetape.com/withdrawals/blofin
+2027-01-01T06:06:00Z,WEEX,BNB Chain,paying,2027-01-01T06:06:00Z,83,79,https://loopholetape.com/withdrawals/weex
+2027-01-01T06:05:40Z,WEEX,TRON,paying,2027-01-01T06:05:03Z,20,28,https://loopholetape.com/withdrawals/weex
+2027-01-01T06:05:40Z,WEEX,Solana,paying,2027-01-01T06:04:01Z,5,7,https://loopholetape.com/withdrawals/weex
+2027-01-01T06:05:40Z,WEEX,Ethereum,paying,2027-01-01T06:03:11Z,7,4,https://loopholetape.com/withdrawals/weex
+2027-01-01T06:05:40Z,WEEX,Arbitrum,idle,2027-01-01T04:54:59Z,0,3,https://loopholetape.com/withdrawals/weex
+2027-01-01T06:05:40Z,WEEX,Polygon,paying,2027-01-01T05:20:00Z,1,2,https://loopholetape.com/withdrawals/weex
+2027-01-01T06:05:40Z,WEEX,Base,rare,2026-12-31T19:32:00Z,0,0,https://loopholetape.com/withdrawals/weex
+2027-01-01T06:05:40Z,XT.com,BNB Chain,paying,2027-01-01T06:04:32Z,16,14,https://loopholetape.com/withdrawals/xt
+2027-01-01T06:05:40Z,XT.com,TRON,paying,2027-01-01T05:46:24Z,3,5,https://loopholetape.com/withdrawals/xt
+2027-01-01T06:05:40Z,XT.com,Polygon,paying,2027-01-01T05:59:42Z,3,3,https://loopholetape.com/withdrawals/xt
+2027-01-01T06:05:40Z,XT.com,Ethereum,rare,2027-01-01T03:46:59Z,0,0,https://loopholetape.com/withdrawals/xt
+2027-01-01T06:05:40Z,XT.com,Arbitrum,rare,2027-01-01T03:58:12Z,0,0,https://loopholetape.com/withdrawals/xt
+2027-01-01T06:05:40Z,XT.com,Base,rare,2027-01-01T04:32:52Z,0,0,https://loopholetape.com/withdrawals/xt
+2027-01-01T06:05:40Z,Bitso,Ethereum,paying,2027-01-01T06:00:47Z,16,26,https://loopholetape.com/withdrawals/bitso
+2027-01-01T06:05:40Z,Bitso,Polygon,paying,2027-01-01T05:57:42Z,13,15,https://loopholetape.com/withdrawals/bitso
+2027-01-01T06:05:40Z,Bitso,TRON,paying,2027-01-01T05:56:42Z,7,7,https://loopholetape.com/withdrawals/bitso
+2027-01-01T06:05:40Z,Bitso,Arbitrum,paying,2027-01-01T05:45:07Z,2,7,https://loopholetape.com/withdrawals/bitso
+2027-01-01T06:05:40Z,Bitso,Base,paying,2027-01-01T05:07:33Z,1,4,https://loopholetape.com/withdrawals/bitso
+2027-01-01T06:05:40Z,Pionex,BNB Chain,paying,2027-01-01T05:57:16Z,15,20,https://loopholetape.com/withdrawals/pionex
+2027-01-01T06:05:40Z,Pionex,TRON,paying,2027-01-01T06:01:09Z,7,13,https://loopholetape.com/withdrawals/pionex
+2027-01-01T06:05:40Z,Pionex,Ethereum,idle,2027-01-01T03:40:11Z,0,2,https://loopholetape.com/withdrawals/pionex
+2027-01-01T06:05:40Z,Pionex,Arbitrum,paying,2027-01-01T05:18:17Z,3,2,https://loopholetape.com/withdrawals/pionex
+2027-01-01T06:05:40Z,Pionex,Base,rare,2026-12-31T22:29:06Z,0,0,https://loopholetape.com/withdrawals/pionex
+2027-01-01T06:06:12Z,Indodax,BNB Chain,paying,2027-01-01T06:06:12Z,69,89,https://loopholetape.com/withdrawals/indodax
+2027-01-01T06:05:40Z,Indodax,Solana,paying,2027-01-01T06:03:55Z,27,19,https://loopholetape.com/withdrawals/indodax
+2027-01-01T06:05:40Z,Indodax,TRON,paying,2027-01-01T06:03:06Z,16,18,https://loopholetape.com/withdrawals/indodax
+2027-01-01T06:05:40Z,Indodax,Ethereum,paying,2027-01-01T05:49:23Z,5,8,https://loopholetape.com/withdrawals/indodax
+2027-01-01T06:05:40Z,Indodax,Polygon,rare,2027-01-01T03:11:47Z,0,0,https://loopholetape.com/withdrawals/indodax
+2027-01-01T06:05:40Z,Indodax,Base,rare,2027-01-01T05:47:09Z,1,1,https://loopholetape.com/withdrawals/indodax
+2027-01-01T06:05:40Z,CoinSpot,Ethereum,paying,2027-01-01T06:03:59Z,67,62,https://loopholetape.com/withdrawals/coinspot
+2027-01-01T06:05:52Z,CoinSpot,BNB Chain,paying,2027-01-01T06:05:52Z,17,21,https://loopholetape.com/withdrawals/coinspot
+2027-01-01T06:05:40Z,CoinSpot,Polygon,paying,2027-01-01T06:03:14Z,17,11,https://loopholetape.com/withdrawals/coinspot
+2027-01-01T06:05:40Z,CoinSpot,Base,rare,2027-01-01T05:56:29Z,2,1,https://loopholetape.com/withdrawals/coinspot
+2027-01-01T06:05:40Z,CoinSpot,Arbitrum,rare,2026-12-31T05:57:21Z,0,0,https://loopholetape.com/withdrawals/coinspot
+2027-01-01T06:05:40Z,Nexo,Ethereum,paying,2027-01-01T05:42:59Z,3,7,https://loopholetape.com/withdrawals/nexo
+2027-01-01T06:05:40Z,Nexo,Polygon,rare,2027-01-01T00:07:23Z,0,0,https://loopholetape.com/withdrawals/nexo
+2027-01-01T06:05:40Z,Nexo,BNB Chain,rare,2027-01-01T04:57:55Z,0,0,https://loopholetape.com/withdrawals/nexo
+2027-01-01T06:05:40Z,Nexo,Arbitrum,rare,2027-01-01T02:10:06Z,0,0,https://loopholetape.com/withdrawals/nexo
+2027-01-01T06:05:40Z,Nexo,Base,rare,2026-12-31T16:24:06Z,0,0,https://loopholetape.com/withdrawals/nexo
+2027-01-01T06:05:40Z,CoinW,BNB Chain,paying,2027-01-01T06:03:51Z,15,21,https://loopholetape.com/withdrawals/coinw
+2027-01-01T06:05:45Z,CoinW,TRON,paying,2027-01-01T06:05:45Z,23,16,https://loopholetape.com/withdrawals/coinw
+2027-01-01T06:05:40Z,CoinW,Polygon,paying,2027-01-01T05:40:11Z,2,2,https://loopholetape.com/withdrawals/coinw
+2027-01-01T06:05:40Z,CoinW,Arbitrum,paying,2027-01-01T05:56:42Z,9,1,https://loopholetape.com/withdrawals/coinw
+2027-01-01T06:05:40Z,CoinW,Ethereum,idle,2027-01-01T05:01:35Z,0,1,https://loopholetape.com/withdrawals/coinw
+2027-01-01T06:05:40Z,CoinW,Base,rare,2026-12-31T10:54:35Z,0,0,https://loopholetape.com/withdrawals/coinw
+2027-01-01T06:05:40Z,Luno,Ethereum,paying,2027-01-01T06:02:11Z,2,4,https://loopholetape.com/withdrawals/luno
+2027-01-01T06:06:03Z,Bitkub,BNB Chain,paying,2027-01-01T06:06:03Z,192,202,https://loopholetape.com/withdrawals/bitkub
+2027-01-01T06:05:40Z,Bitkub,Ethereum,paying,2027-01-01T05:41:59Z,3,12,https://loopholetape.com/withdrawals/bitkub
+2027-01-01T06:05:40Z,Bitkub,Polygon,paying,2027-01-01T06:04:05Z,12,13,https://loopholetape.com/withdrawals/bitkub
+2027-01-01T06:05:40Z,Bitkub,TRON,paying,2027-01-01T05:50:54Z,5,7,https://loopholetape.com/withdrawals/bitkub
+2027-01-01T06:05:40Z,Bitkub,Base,rare,2027-01-01T04:16:36Z,0,1,https://loopholetape.com/withdrawals/bitkub
+2027-01-01T06:05:40Z,Bitkub,Arbitrum,rare,2027-01-01T04:48:26Z,0,1,https://loopholetape.com/withdrawals/bitkub
+2027-01-01T06:05:40Z,Paribu,TRON,idle,2027-01-01T04:57:51Z,0,2,https://loopholetape.com/withdrawals/paribu
+2027-01-01T06:05:40Z,Paribu,Arbitrum,idle,2026-12-31T23:44:19Z,0,2,https://loopholetape.com/withdrawals/paribu
+2027-01-01T06:05:40Z,Paribu,Ethereum,paying,2027-01-01T06:00:59Z,3,1,https://loopholetape.com/withdrawals/paribu
+2027-01-01T06:05:40Z,Paribu,BNB Chain,rare,2026-12-30T09:45:27Z,0,0,https://loopholetape.com/withdrawals/paribu
+2027-01-01T06:05:40Z,HitBTC,Polygon,paying,2027-01-01T06:03:02Z,8,9,https://loopholetape.com/withdrawals/hitbtc
+2027-01-01T06:05:40Z,HitBTC,Ethereum,rare,2027-01-01T05:11:59Z,1,1,https://loopholetape.com/withdrawals/hitbtc
+2027-01-01T06:05:40Z,NonKYC,BNB Chain,paying,2027-01-01T05:42:58Z,3,5,https://loopholetape.com/withdrawals/nonkyc
+2027-01-01T06:05:40Z,NonKYC,Solana,rare,2027-01-01T05:42:29Z,1,1,https://loopholetape.com/withdrawals/nonkyc
+2027-01-01T06:05:40Z,NonKYC,Ethereum,rare,2027-01-01T05:43:47Z,1,1,https://loopholetape.com/withdrawals/nonkyc
+2027-01-01T06:06:00Z,NonKYC,TRON,rare,2027-01-01T06:06:00Z,0,0,https://loopholetape.com/withdrawals/nonkyc
+2027-01-01T06:05:40Z,NonKYC,Polygon,rare,2027-01-01T03:19:29Z,0,0,https://loopholetape.com/withdrawals/nonkyc
+2027-01-01T06:05:40Z,NonKYC,Arbitrum,rare,2027-01-01T01:43:58Z,0,0,https://loopholetape.com/withdrawals/nonkyc
+2027-01-01T06:05:40Z,NonKYC,Base,rare,2026-12-31T23:36:59Z,0,0,https://loopholetape.com/withdrawals/nonkyc
+2027-01-01T06:05:40Z,BtcTurk,Ethereum,paying,2027-01-01T06:04:23Z,4,3,https://loopholetape.com/withdrawals/btcturk
+2027-01-01T06:05:40Z,BtcTurk,Arbitrum,rare,2026-12-29T11:47:29Z,0,0,https://loopholetape.com/withdrawals/btcturk
+2027-01-01T06:05:40Z,BtcTurk,BNB Chain,rare,2026-12-31T07:10:34Z,0,0,https://loopholetape.com/withdrawals/btcturk
+2027-01-01T06:05:40Z,BtcTurk,Polygon,rare,2026-12-29T11:47:55Z,0,0,https://loopholetape.com/withdrawals/btcturk
+2027-01-01T06:05:40Z,BtcTurk,Base,rare,2026-12-29T11:47:40Z,0,0,https://loopholetape.com/withdrawals/btcturk
+2027-01-01T06:05:40Z,Binance.US,BNB Chain,paying,2027-01-01T05:57:08Z,1,7,https://loopholetape.com/withdrawals/binance-us
+2027-01-01T06:05:40Z,Binance.US,Ethereum,paying,2027-01-01T05:51:35Z,2,5,https://loopholetape.com/withdrawals/binance-us
+2027-01-01T06:05:40Z,Binance.US,Polygon,rare,2027-01-01T05:56:41Z,1,0,https://loopholetape.com/withdrawals/binance-us
+2027-01-01T06:05:40Z,VALR,Ethereum,paying,2027-01-01T06:02:47Z,2,6,https://loopholetape.com/withdrawals/valr
+2027-01-01T06:05:40Z,VALR,TRON,paying,2027-01-01T06:03:33Z,4,4,https://loopholetape.com/withdrawals/valr
+2027-01-01T06:05:40Z,VALR,Base,rare,2026-12-31T12:04:10Z,0,0,https://loopholetape.com/withdrawals/valr
+2027-01-01T06:05:40Z,VALR,Arbitrum,rare,2027-01-01T00:48:06Z,0,0,https://loopholetape.com/withdrawals/valr
+2027-01-01T06:06:01Z,Lemon,BNB Chain,paying,2027-01-01T06:06:01Z,36,51,https://loopholetape.com/withdrawals/lemon
+2027-01-01T06:05:40Z,Lemon,TRON,paying,2027-01-01T06:03:33Z,2,7,https://loopholetape.com/withdrawals/lemon
+2027-01-01T06:05:40Z,Lemon,Polygon,paying,2027-01-01T05:58:03Z,4,7,https://loopholetape.com/withdrawals/lemon
+2027-01-01T06:05:40Z,Lemon,Ethereum,paying,2027-01-01T06:02:35Z,7,6,https://loopholetape.com/withdrawals/lemon
+2027-01-01T06:05:40Z,Lemon,Arbitrum,rare,2027-01-01T02:51:43Z,0,0,https://loopholetape.com/withdrawals/lemon
+2027-01-01T06:05:40Z,Lemon,Base,rare,2027-01-01T05:18:56Z,1,0,https://loopholetape.com/withdrawals/lemon
+2027-01-01T06:05:40Z,MaiCoin,BNB Chain,paying,2027-01-01T06:04:58Z,32,49,https://loopholetape.com/withdrawals/maicoin
+2027-01-01T06:05:40Z,MaiCoin,Ethereum,paying,2027-01-01T06:01:11Z,7,9,https://loopholetape.com/withdrawals/maicoin
+2027-01-01T06:05:40Z,MaiCoin,Polygon,paying,2027-01-01T05:57:59Z,9,7,https://loopholetape.com/withdrawals/maicoin
+2027-01-01T06:05:40Z,MaiCoin,Arbitrum,paying,2027-01-01T05:27:22Z,2,3,https://loopholetape.com/withdrawals/maicoin
+2027-01-01T06:05:40Z,MAX,BNB Chain,paying,2027-01-01T06:01:28Z,3,8,https://loopholetape.com/withdrawals/max
+2027-01-01T06:05:40Z,MAX,Polygon,rare,2027-01-01T05:36:14Z,1,1,https://loopholetape.com/withdrawals/max
+2027-01-01T06:05:40Z,MAX,Ethereum,rare,2027-01-01T05:19:23Z,1,1,https://loopholetape.com/withdrawals/max
+2027-01-01T06:05:40Z,MAX,Arbitrum,rare,2027-01-01T04:31:52Z,0,0,https://loopholetape.com/withdrawals/max
+2027-01-01T06:05:49Z,BitoPro,BNB Chain,paying,2027-01-01T06:05:49Z,32,60,https://loopholetape.com/withdrawals/bitopro
+2027-01-01T06:05:40Z,BitoPro,Ethereum,paying,2027-01-01T05:53:59Z,18,6,https://loopholetape.com/withdrawals/bitopro
+2027-01-01T06:05:40Z,BitoPro,Polygon,rare,2026-12-31T14:42:21Z,0,0,https://loopholetape.com/withdrawals/bitopro
+2027-01-01T06:06:17Z,Hotcoin,BNB Chain,paying,2027-01-01T06:06:17Z,23,39,https://loopholetape.com/withdrawals/hotcoin
+2027-01-01T06:05:40Z,Hotcoin,Polygon,rare,2027-01-01T05:49:12Z,3,2,https://loopholetape.com/withdrawals/hotcoin
+2027-01-01T06:05:40Z,Hotcoin,Arbitrum,rare,2027-01-01T05:38:12Z,1,1,https://loopholetape.com/withdrawals/hotcoin
+2027-01-01T06:05:40Z,Hotcoin,Solana,rare,2027-01-01T04:26:01Z,0,0,https://loopholetape.com/withdrawals/hotcoin
+2027-01-01T06:05:40Z,Hotcoin,Ethereum,rare,2027-01-01T02:25:23Z,0,0,https://loopholetape.com/withdrawals/hotcoin
+2027-01-01T06:05:40Z,Hotcoin,TRON,rare,2026-12-31T16:56:06Z,0,0,https://loopholetape.com/withdrawals/hotcoin
+2027-01-01T06:05:40Z,Shakepay,Ethereum,paying,2027-01-01T05:52:35Z,14,24,https://loopholetape.com/withdrawals/shakepay
+2027-01-01T06:05:40Z,Shakepay,Arbitrum,rare,2027-01-01T06:00:11Z,1,0,https://loopholetape.com/withdrawals/shakepay
+2027-01-01T06:05:40Z,Shakepay,Polygon,rare,2027-01-01T06:00:29Z,1,0,https://loopholetape.com/withdrawals/shakepay
+2027-01-01T06:05:40Z,Shakepay,Base,rare,2027-01-01T00:00:49Z,0,0,https://loopholetape.com/withdrawals/shakepay
+2027-01-01T06:05:40Z,Coinhako,Ethereum,paying,2027-01-01T05:48:59Z,1,3,https://loopholetape.com/withdrawals/coinhako
+2027-01-01T06:05:40Z,Coins.ph,Ethereum,paying,2027-01-01T05:16:23Z,1,2,https://loopholetape.com/withdrawals/coins-ph
+2027-01-01T06:05:40Z,Coins.ph,BNB Chain,rare,2027-01-01T03:15:01Z,0,1,https://loopholetape.com/withdrawals/coins-ph
+2027-01-01T06:05:40Z,Coins.ph,Arbitrum,rare,2027-01-01T03:15:01Z,0,0,https://loopholetape.com/withdrawals/coins-ph
+2027-01-01T06:05:40Z,OSL,TRON,paying,2027-01-01T06:00:16Z,8,10,https://loopholetape.com/withdrawals/osl
+2027-01-01T06:05:40Z,OSL,BNB Chain,rare,2027-01-01T05:18:13Z,1,3,https://loopholetape.com/withdrawals/osl
+2027-01-01T06:05:40Z,OSL,Ethereum,rare,2027-01-01T04:27:11Z,0,1,https://loopholetape.com/withdrawals/osl
+2027-01-01T06:05:40Z,OSL,Solana,rare,2027-01-01T04:07:03Z,0,1,https://loopholetape.com/withdrawals/osl
+2027-01-01T06:05:40Z,OSL,Polygon,rare,2026-12-25T11:52:11Z,0,0,https://loopholetape.com/withdrawals/osl
+2027-01-01T06:05:40Z,SwissBorg,Solana,paying,2027-01-01T05:23:12Z,2,3,https://loopholetape.com/withdrawals/swissborg
+2027-01-01T06:05:40Z,SwissBorg,Ethereum,rare,2027-01-01T01:26:35Z,0,0,https://loopholetape.com/withdrawals/swissborg
+2027-01-01T06:05:40Z,SwissBorg,Arbitrum,rare,2026-12-31T15:32:40Z,0,0,https://loopholetape.com/withdrawals/swissborg
+2027-01-01T06:05:40Z,SwissBorg,Polygon,rare,2026-12-31T20:37:26Z,0,0,https://loopholetape.com/withdrawals/swissborg
+2027-01-01T06:05:40Z,SwissBorg,Base,rare,2026-12-31T18:57:39Z,0,0,https://loopholetape.com/withdrawals/swissborg
+2027-01-01T06:05:40Z,Binance,Bitcoin,paying,2027-01-01T06:05:27Z,,,https://loopholetape.com/withdrawals/binance
+2027-01-01T06:05:40Z,Kraken,Bitcoin,paying,2027-01-01T06:05:27Z,,,https://loopholetape.com/withdrawals/kraken
+2027-01-01T06:05:40Z,Coinbase,Bitcoin,paying,2027-01-01T06:05:27Z,,,https://loopholetape.com/withdrawals/coinbase
+2027-01-01T06:05:40Z,OKX,Bitcoin,paying,2027-01-01T06:05:27Z,,,https://loopholetape.com/withdrawals/okx
+2027-01-01T06:05:40Z,Bybit,Bitcoin,paying,2027-01-01T06:05:27Z,,,https://loopholetape.com/withdrawals/bybit
+2027-01-01T06:05:40Z,Crypto.com,Bitcoin,paying,2027-01-01T06:05:27Z,,,https://loopholetape.com/withdrawals/crypto-com
+2027-01-01T06:05:40Z,Bitget,Bitcoin,paying,2027-01-01T06:05:27Z,,,https://loopholetape.com/withdrawals/bitget
+2027-01-01T06:05:40Z,Gate,Bitcoin,rare,2027-01-01T06:05:27Z,,,https://loopholetape.com/withdrawals/gate
+2027-01-01T06:05:40Z,Revolut,Bitcoin,paying,2027-01-01T06:05:27Z,,,https://loopholetape.com/withdrawals/revolut
+2027-01-01T06:05:40Z,HTX,Bitcoin,paying,2027-01-01T06:05:27Z,,,https://loopholetape.com/withdrawals/htx
+2027-01-01T06:05:40Z,Gemini,Bitcoin,rare,2027-01-01T05:46:38Z,,,https://loopholetape.com/withdrawals/gemini
+2027-01-01T06:05:40Z,Poloniex,Bitcoin,rare,2027-01-01T05:46:38Z,,,https://loopholetape.com/withdrawals/poloniex
+2027-01-01T06:05:40Z,Bitvavo,Bitcoin,paying,2027-01-01T06:05:27Z,,,https://loopholetape.com/withdrawals/bitvavo
+2027-01-01T06:05:40Z,Bitfinex,Bitcoin,rare,2027-01-01T03:31:49Z,,,https://loopholetape.com/withdrawals/bitfinex
+2027-01-01T06:05:40Z,Phemex,Bitcoin,rare,2027-01-01T03:02:39Z,,,https://loopholetape.com/withdrawals/phemex
+2027-01-01T06:05:40Z,WhiteBIT,Bitcoin,rare,2027-01-01T06:05:27Z,,,https://loopholetape.com/withdrawals/whitebit
+2027-01-01T06:05:40Z,BloFin,Bitcoin,rare,2027-01-01T05:09:12Z,,,https://loopholetape.com/withdrawals/blofin
+2027-01-01T06:05:40Z,WEEX,Bitcoin,rare,2027-01-01T05:46:38Z,,,https://loopholetape.com/withdrawals/weex
+2027-01-01T06:05:40Z,Pionex,Bitcoin,rare,2027-01-01T06:05:27Z,,,https://loopholetape.com/withdrawals/pionex
+2027-01-01T06:05:40Z,CoinSpot,Bitcoin,paying,2027-01-01T06:05:27Z,,,https://loopholetape.com/withdrawals/coinspot
+2027-01-01T06:05:40Z,CoinW,Bitcoin,rare,2026-12-31T23:17:57Z,,,https://loopholetape.com/withdrawals/coinw
+2027-01-01T06:05:40Z,NonKYC,Bitcoin,rare,2027-01-01T03:02:39Z,,,https://loopholetape.com/withdrawals/nonkyc
+2027-01-01T06:05:40Z,OSL,Bitcoin,rare,2026-12-31T20:43:53Z,,,https://loopholetape.com/withdrawals/osl
+2027-01-01T06:05:40Z,SwissBorg,Bitcoin,rare,2027-01-01T04:51:17Z,,,https://loopholetape.com/withdrawals/swissborg
